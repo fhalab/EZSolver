@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # Data
-export LOAD_FROM="../EZMechsolve_assets/checkpoints/flower_new_dataset/best_large_hyperparam/model.2880000_95.pt"
+export LOAD_FROM="../EZSolver_assets/checkpoints/FlowER.pt"
 export TRAIN_FILE=$PWD/data/EZFlow/EZFlow/train_exo.txt
 export VAL_FILE=$PWD/data/EZFlow/EZFlow/val_exo.txt
 export MODEL_PATH=$PWD/../EZSolver_assets/checkpoints
