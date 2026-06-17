@@ -13,6 +13,39 @@ EZSolver is a generative model for reaction mechanism prediction that leverages 
 
 ---
 
+## 📂 Project Structure
+
+```bash
+EZSolver/
+├── .gitignore             # Git ignore file configuration
+├── checkpoints/           # Model checkpoints folder (place FlowER.pt here)
+├── EZSolver.py            # Main entry point for predicting reaction mechanisms
+├── EZFlow.py              # Evaluation script to compute single-step prediction
+├── LICENSE                # MIT License file
+├── train.py               # Model training script 
+├── settings.py            # Configuration & hyperparameter parser (Args class)
+├── requirements.txt       # Python package dependencies list
+├── review_mechanisms.ipynb # Jupyter Notebook for visual inspection of results
+├── plot_accuracy.py       # Utility for plotting model evaluation accuracies
+├── run_train.sh           # Shell script to start the training pipeline
+├── run_EZFlow.sh          # Shell script to run model evaluation
+├── run_EZSolver.sh        # Shell script to execute mechanism pathfinding
+├── data/                  # Reaction dataset and curation folder
+│   ├── data_curation/     # Raw dataset processing scripts
+│   │   ├── map.py         # Atom mapping & polar/radical classification script
+│   │   └── mmff.py        # Force field energy minimization & direction classification script
+│   ├── EZFlow/            # Training/evaluation reaction files
+│   └── EZSolver/          # Test reaction database JSONs
+└── utils/                 # Utilities folder
+    ├── predict_utils.py   # Distributed inference helper functions
+    ├── data_utils.py      # BE matrices operations and datasets
+    ├── physical_filters.py # Octet rule, charge sanity, and chemistry evaluation rules
+    ├── train_utils.py     # Noam scheduler and setup loggers
+    ├── map_utils.py       # Atom mapping utilities
+    └── rounding.py        # Quantization / rounding methods for BE matrices
+```
+
+---
 
 ## ⚙️ Installation & Environment Setup
 
@@ -154,38 +187,6 @@ python mmff.py
   * `*_fwd.txt`: Reactions that are exothermic ($\Delta E < 0$).
   * `*_bwd.txt`: Reactions that are endothermic ($\Delta E > 0$).
   * `*_combined.txt`: Flipped backward reactions combined with forward reactions to keep all pathways exothermic.
-
-## 📂 Project Structure
-
-```bash
-EZSolver/
-├── .gitignore             # Git ignore file configuration
-├── checkpoints/           # Model checkpoints folder (place FlowER.pt here)
-├── EZSolver.py            # Main entry point for predicting reaction mechanisms
-├── EZFlow.py              # Evaluation script to compute single-step prediction
-├── LICENSE                # MIT License file
-├── train.py               # Model training script 
-├── settings.py            # Configuration & hyperparameter parser (Args class)
-├── requirements.txt       # Python package dependencies list
-├── review_mechanisms.ipynb # Jupyter Notebook for visual inspection of results
-├── plot_accuracy.py       # Utility for plotting model evaluation accuracies
-├── run_train.sh           # Shell script to start the training pipeline
-├── run_EZFlow.sh          # Shell script to run model evaluation
-├── run_EZSolver.sh        # Shell script to execute mechanism pathfinding
-├── data/                  # Reaction dataset and curation folder
-│   ├── data_curation/     # Raw dataset processing scripts
-│   │   ├── map.py         # Atom mapping & polar/radical classification script
-│   │   └── mmff.py        # Force field energy minimization & direction classification script
-│   ├── EZFlow/            # Training/evaluation reaction files
-│   └── EZSolver/          # Test reaction database JSONs
-└── utils/                 # Utilities folder
-    ├── predict_utils.py   # Distributed inference helper functions
-    ├── data_utils.py      # BE matrices operations and datasets
-    ├── physical_filters.py # Octet rule, charge sanity, and chemistry evaluation rules
-    ├── train_utils.py     # Noam scheduler and setup loggers
-    ├── map_utils.py       # Atom mapping utilities
-    └── rounding.py        # Quantization / rounding methods for BE matrices
-```
 
 ---
 
