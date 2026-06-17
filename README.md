@@ -31,6 +31,14 @@ All dependencies, including PyTorch configured for CUDA 11.8 and chemistry libra
 pip install -r requirements.txt
 ```
 
+### 3. Download Model Checkpoints
+The pre-trained model checkpoints (such as `FlowER.pt`) can be downloaded from Hugging Face:
+🔗 **[LunHsin/EZSolver on Hugging Face Repository](https://huggingface.co/LunHsin/EZSolver)**
+
+*(Note: Model descriptions can be viewed directly on the Hugging Face model repository page.)*
+
+Please download the checkpoint file and place it inside the existing `checkpoints/` directory.
+
 ---
 
 ## 📁 Dataset Descriptions
@@ -152,6 +160,7 @@ python mmff.py
 ```bash
 EZSolver/
 ├── .gitignore             # Git ignore file configuration
+├── checkpoints/           # Model checkpoints folder (place FlowER.pt here)
 ├── EZSolver.py            # Main entry point for predicting reaction mechanisms
 ├── EZFlow.py              # Evaluation script to compute single-step prediction
 ├── LICENSE                # MIT License file
