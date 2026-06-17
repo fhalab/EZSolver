@@ -1,0 +1,867 @@
+{
+    "69_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 3859.9
+        }
+    ],
+    "974_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 2496.14
+        }
+    ],
+    "1002_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1257.31
+        }
+    ],
+    "340_1": [
+        {
+            "Mechanism": [
+                "*C1OC(CO)C(O)C(OC2OC(CO)C(O)C(O)C2O)C1NC(C)=O.CC(=O)NC1C(O)CC(OP(=O)([O-])OCC2OC(n3ccc(N)nc3=O)C(O)C2O)(C(=O)[O-])OC1C(O)C(O)CO.CCc1c[nH]cn1.CCc1ccc([O-])cc1",
+                "*C1OC(CO)C(O)C(OC2OC(CO)C(O)C(O)C2O)C1NC(C)=O.CC(=O)NC1C(O)C=C(C(=O)[O-])OC1C(O)C(O)CO.CCc1c[nH]cn1.CCc1ccc([O-])cc1.Nc1ccn(C2OC(COP(=O)([O-])O)C(O)C2O)c(=O)n1",
+                "*C1OC(CO)C(O)C(OC2OC(CO)C(O)C(OC3(C(=O)[O-])CC(O)C(NC(C)=O)C(C(O)C(O)CO)O3)C2O)C1NC(C)=O.CCc1c[nH]cn1.CCc1ccc([O-])cc1.Nc1ccn(C2OC(COP(=O)([O-])O)C(O)C2O)c(=O)n1"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 2531.63
+        }
+    ],
+    "667_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 650.48
+        }
+    ],
+    "203_2": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1167.8
+        }
+    ],
+    "61_1": [
+        {
+            "Mechanism": [
+                "CC1CCCN1.CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])C=CC=C(O)C(=O)[O-]",
+                "CC1CCC[NH+]1C(C=C(O)C(=O)[O-])CC(=O)[O-].CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1",
+                "CC1CCCN1.CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])CC=CC(=O)C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 1186.33
+        }
+    ],
+    "821_1": [
+        {
+            "Mechanism": [
+                "*C(N)C(=O)NC(*)C(=O)O.CCC(=O)O.CCC(=O)[O-].O",
+                "*C(NC(O)(O)C(*)N)C(=O)O.CCC(=O)O.CCC(=O)[O-]",
+                "*C(N)C(=O)O.*C(N)C(=O)O.CCC(=O)O.CCC(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 351.97
+        }
+    ],
+    "976_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 4162.13
+        }
+    ],
+    "343_1": [
+        {
+            "Mechanism": [
+                "CC(=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])CC(=O)[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "CC(=CC(=O)SCCNC(=O)CCNC(O)(O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])CC(=O)[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "CC(O)(CC(=O)[O-])CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 2403.36
+        }
+    ],
+    "548_1": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)[O-].CCCC(O)(O)n1c[nH+]c(CC)c1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)[O-].CCCC(O)(O)[NH+]1C=NC(CC)=C1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCC=C(O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCC=C(O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.OC1COC(O)C(O)C1O.OC1COC(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.OC1COC(O)C(O)C1O.OC1COC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)",
+                "0.0 (FWD)",
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 1346.6
+        }
+    ],
+    "684_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1936.25
+        }
+    ],
+    "658_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1526.29
+        }
+    ],
+    "654_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 2087.24
+        }
+    ],
+    "499_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 3147.19
+        }
+    ],
+    "192_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1414.29
+        }
+    ],
+    "335_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1365.23
+        }
+    ],
+    "831_1": [
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OC2C(O)C(O)OC(CO)C2O)C(O)C(O)C1O",
+                "CCCC(=O)[O-].CCCC(O)(O)O.OCC1OC(OC2C(O)C(O)OC(CO)C2O)C(O)C(O)C1O",
+                "CCCC(=O)[O-].CCCC(O)(O)OC1OC(CO)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 794.06
+        }
+    ],
+    "726_2": [
+        {
+            "Mechanism": [
+                "*C(N)=O.CCCCC[NH3+].CCO.CCO.O",
+                "*C(N)(O)O.CCCCC[NH3+].CCO.CCO",
+                "*C(=O)O.CCCCC[NH3+].CCO.CCO.N"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 407.15
+        }
+    ],
+    "350_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 2809.22
+        }
+    ],
+    "550_1": [
+        {
+            "Mechanism": [
+                "CC(=O)C(=O)[O-].CCCC(=O)[O-].CCCCC[NH3+].CCCCNC(N)=[NH2+].O=CC(O)COP(=O)([O-])[O-]",
+                "CC(=O)C(=O)[O-].CCCC(=O)O.CCCCCN.CCCCNC(N)=[NH2+].O=CC(O)COP(=O)([O-])[O-]",
+                "C=C(O)C(=O)[O-].CCCC(=O)O.CCCCCN.CCCCNC(N)=[NH2+].O=CC(O)COP(=O)([O-])[O-]",
+                "CCCC(=O)O.CCCCCN.CCCCNC(N)=[NH2+].O=C([O-])C(=O)CC(O)C(O)COP(=O)([O-])[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 875.21
+        }
+    ],
+    "48_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1753.38
+        }
+    ],
+    "341_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 3419.96
+        }
+    ],
+    "529_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1639.48
+        }
+    ],
+    "388_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 401.32
+        }
+    ],
+    "653_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1803.64
+        }
+    ],
+    "396_1": [
+        {
+            "Mechanism": [
+                "*C(N)C(=O)NC(*)C(=O)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCO.CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O.O",
+                "*C(N)C(=O)O.*C(N)C(=O)OCC.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O.O",
+                "*C(N)C(=O)O.*C(N)C(=O)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCO.CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O"
+            ],
+            "Path": [
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 1637.75
+        }
+    ],
+    "329_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1701.41
+        }
+    ],
+    "827_1": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC(O)C(O)C(O)C(O)(CO)OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 784.36
+        }
+    ],
+    "825_2": [
+        {
+            "Mechanism": [
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2c1ncn2C1OC(CO)C(O)C1O.O",
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2[n-]c[nH+]c12.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2[nH]cnc12.OCC1OC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 1040.32
+        }
+    ],
+    "148_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1346.35
+        }
+    ],
+    "71_4": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1ccn(C2CC(O)C(CO)O2)c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1cc[nH]c(=O)[nH]1.OCC1OC=CC1O",
+                "CCC(=O)[O-].CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O=c1cc[nH]c(=O)[nH]1.OCC1OC(O)CC1O"
+            ],
+            "Path": [
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 1135.03
+        }
+    ],
+    "203_1": [
+        {
+            "Mechanism": [
+                "CC(=O)NC1C(O)OC(CO)C(OC2OC(CO)C(O)C(OC(C)C(=O)O)C2NC(C)=O)C1O.CCC(=O)[O-].CCCC(=O)O.O",
+                "CC(=O)NC(C=O)C(OC(C)C(=O)O)C(O)C(O)CO.CC(=O)NC1C(O)OC(CO)C(O)C1O.CCC(=O)[O-].CCCC(=O)O",
+                "CC(=O)NC1C(O)OC(CO)C(O)C1O.CC(=O)NC1C(O)OC(CO)C(O)C1OC(C)C(=O)O.CCC(=O)[O-].CCCC(=O)O"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 1206.7
+        }
+    ],
+    "615_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1628.35
+        }
+    ],
+    "659_2": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 706.72
+        }
+    ],
+    "612_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 2586.18
+        }
+    ],
+    "560_1": [
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OC2C(CO)OC(OC3C(CO)OC(OC4C(CO)OC(O)C(O)C4O)C(O)C3O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)OC1OC(CO)C(OC2OC(CO)C(O)C(O)C2O)C(O)C1O.CCCC(=O)[O-].O.OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O.OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 1497.57
+        }
+    ],
+    "874_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1290.91
+        }
+    ],
+    "680_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 999.24
+        }
+    ],
+    "659_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 794.76
+        }
+    ],
+    "344_1": [
+        {
+            "Mechanism": [
+                "*NC(CCCC[NH3+])C(*)=O.CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCC[NH2+]C(C)(O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(*)=O.CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCC[NH2+]C(C)=O)C(*)=O.CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 2515.39
+        }
+    ],
+    "1_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1060.41
+        }
+    ],
+    "332_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 2680.48
+        }
+    ],
+    "708_2": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1079.0
+        }
+    ],
+    "982_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1288.65
+        }
+    ],
+    "79_2": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 993.33
+        }
+    ],
+    "941_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 3804.37
+        }
+    ],
+    "950_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 778.14
+        }
+    ],
+    "564_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1890.45
+        }
+    ],
+    "774_2": [
+        {
+            "Mechanism": [
+                "CC(=O)NC1C(O)OC(CO)C(OC2OC(CO)C(O)C(OC(C)C(=O)O)C2NC(C)=O)C1O.CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.O",
+                "CC(=O)NC1C(O)OC(CO)C(O)C1O.CCC(=O)OC1OC(CO)C(O)C(OC(C)C(=O)O)C1NC(C)=O.CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.O",
+                "CC(=O)NC1C(O)OC(CO)C(O)C1O.CC(=O)NC1C(O)OC(CO)C(O)C1OC(C)C(=O)O.CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O"
+            ],
+            "Path": [
+                "exo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 1406.53
+        }
+    ],
+    "728_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 2766.06
+        }
+    ],
+    "217_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1053.98
+        }
+    ],
+    "45_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 6547.52
+        }
+    ],
+    "71_2": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1ccn(C2CC(O)C(CO)O2)c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[n-]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=C1C=C[NH+](C2CC(O)C(CO)O2)C(=O)N1",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O=c1cc[nH]c(=O)[nH]1.OCC1OC(O)CC1O"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 3265.86
+        }
+    ],
+    "972_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 4224.52
+        }
+    ],
+    "196_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 2647.99
+        }
+    ],
+    "593_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 3376.13
+        }
+    ],
+    "971_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 2920.46
+        }
+    ],
+    "315_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 4341.26
+        }
+    ],
+    "752_1": [
+        {
+            "Mechanism": [
+                "CCC(C)C.CCCC(N)=O.CCCCC[NH3+].CCc1ccc(O)cc1.NC(=O)C1=CN(C2OC(COP(=O)([O-])OP(=O)([O-])OCC3OC(n4cnc5c(N)ncnc54)C(OP(=O)([O-])[O-])C3O)C(O)C2O)C=CC1.Nc1nc2c(c(=O)[nH]1)[NH+]=C(CNc1ccc(C(=O)NC(CCC(=O)[O-])C(=O)[O-])cc1)CN2",
+                "CCC(C)C.CCCC(N)=O.CCCCCN.CCc1ccc(O)cc1.NC(=O)C1=C[NH+](C2OC(COP(=O)([O-])OP(=O)([O-])OCC3OC(n4cnc5c(N)ncnc54)C(OP(=O)([O-])[O-])C3O)C(O)C2O)C=CC1.Nc1nc2c(c(=O)[nH]1)[NH+]=C(CNc1ccc(C(=O)NC(CCC(=O)[O-])C(=O)[O-])cc1)CN2",
+                "CCC(C)C.CCCC(N)=O.CCCCC[NH3+].CCc1ccc(O)cc1.NC(=O)c1ccc[n+](C2OC(COP(=O)([O-])OP(=O)([O-])OCC3OC(n4cnc5c(N)ncnc54)C(OP(=O)([O-])[O-])C3O)C(O)C2O)c1.Nc1nc2c(c(=O)[nH]1)NC(CNc1ccc(C(=O)NC(CCC(=O)[O-])C(=O)[O-])cc1)CN2"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 12152.18
+        }
+    ],
+    "1003_1": [
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CC[O-].CCc1c[nH+]c[nH]1.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1c[nH+]c[nH]1.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.O=C([O-])C=CC(=O)[O-].[NH4+]"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 3593.04
+        }
+    ],
+    "79_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 4652.63
+        }
+    ],
+    "175_1": [
+        {
+            "Mechanism": [
+                "*C([NH3+])C(=O)NC(*)C(=O)[O-].CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C(NC(O)(O)C(*)[NH3+])C(=O)[O-].CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*C(N)C(=O)[O-].*C([NH3+])C(=O)O.CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 2994.73
+        }
+    ],
+    "22_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 4454.76
+        }
+    ],
+    "867_2": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 1489.87
+        }
+    ]
+}

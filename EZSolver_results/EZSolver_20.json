@@ -1,0 +1,3874 @@
+{
+    "69_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 410.94
+        }
+    ],
+    "974_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 255.57
+        }
+    ],
+    "1002_1": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)C(O)C(O)C1O.OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)OC1(CO)OC(CO)C(O)C1O.OCC1OC(O)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC1OC(CO)(OC2C(CO)OC(O)C(O)C2O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OC2C(CO)OC(OCC3OC(O)C(O)C(O)C3O)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-500.0 (FWD)",
+                "-306.0 (FWD)",
+                "-108.0 (BWD)",
+                "300.0 (BWD)"
+            ],
+            "Total_Score": -614.0,
+            "Avg_Score": -153.5,
+            "time_s": 127.34
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)C(O)C(O)C1O.OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)OC(CO)(OC1OC(CO)C(O)C(O)C1O)C(O)C(O)C(O)CO.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)OC1OC(CO)C(O)C(O)C1O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)OC1OC(CO)C(O)C(O)C1O.OCC(O)C(O)C1OC1(O)CO.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC(O)C(O)C1OC1(O)CO.OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-302.0 (FWD)",
+                "-554.0 (FWD)",
+                "744.0 (FWD)",
+                "-104.0 (BWD)",
+                "744.0 (BWD)",
+                "-256.0 (BWD)"
+            ],
+            "Total_Score": 272.0,
+            "Avg_Score": 45.33,
+            "time_s": 127.34
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)C(O)C(O)C1O.OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)OC(CO)(OC1OC(CO)C(O)C(O)C1O)C(O)C(O)C(O)CO.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC(O)C(O)C(O)C(CO)(OC1OC(CO)C(O)C(O)C1O)OC1C(CO)OC(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)OC(CO)(OC1C(CO)OC(O)C(O)C1O)C(O)C(O)C(O)CO.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC(O)C(O)C(O)C1(CO)OC2OC(CO)C(O1)C(O)C2O.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC(O)C(O)C(O)C(O)(CO)OC1C(CO)OC(OCC2OC(O)C(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-302.0 (FWD)",
+                "-306.0 (FWD)",
+                "-500.0 (FWD)",
+                "300.0 (FWD)",
+                "-108.0 (BWD)",
+                "350.0 (BWD)",
+                "-256.0 (BWD)"
+            ],
+            "Total_Score": -822.0,
+            "Avg_Score": -117.43,
+            "time_s": 127.34
+        }
+    ],
+    "340_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 260.48
+        }
+    ],
+    "667_1": [
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OCC2OC(O)C(O)C2O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC(O)C(O)C(O)C(O)OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)CO.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C1O.OCC1OC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "350.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": 790.0,
+            "Avg_Score": 263.33,
+            "time_s": 78.29
+        },
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OCC2OC(O)C(O)C2O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O.O=CC(O)C(O)C(O)COC1OC(CO)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)CO.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C1O.OCC1OC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-108.0 (FWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": 988.0,
+            "Avg_Score": 329.33,
+            "time_s": 78.29
+        },
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OCC2OC(O)C(O)C2O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O.O=CC(O)C(O)C(O)COC1OC(CO)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)COC(O)C(O)C(O)C(O)CO",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)CO.O=CC(O)C(O)C(O)CO",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)CO.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C1O.OCC1OC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-108.0 (FWD)",
+                "-454.0 (BWD)",
+                "-58.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": 476.0,
+            "Avg_Score": 95.2,
+            "time_s": 78.29
+        },
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OCC2OC(O)C(O)C2O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O.O=CC(O)C(O)C(O)COC1OC(CO)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OCC(O)C(O)C2OC2O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC(O)C(O)C1OC1O.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)CO.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C1O.OCC1OC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "744.0 (FWD)",
+                "-304.0 (FWD)",
+                "744.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": 2280.0,
+            "Avg_Score": 456.0,
+            "time_s": 78.29
+        }
+    ],
+    "203_2": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 133.5
+        }
+    ],
+    "61_1": [
+        {
+            "Mechanism": [
+                "CC1CCCN1.CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])C=CC=C(O)C(=O)[O-]",
+                "CC1CCC[NH2+]1.CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])C=CC=C(O)C(=O)[O-]",
+                "CC1CCC[NH+]1C(C=C(O)C(=O)[O-])CC(=O)[O-].CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1",
+                "CC1CCCN1.CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])CC=CC(=O)C(=O)[O-]"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "-504.0 (BWD)",
+                "-850.0 (BWD)"
+            ],
+            "Total_Score": -1354.0,
+            "Avg_Score": -451.33,
+            "time_s": 134.47
+        },
+        {
+            "Mechanism": [
+                "CC1CCCN1.CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])C=CC=C(O)C(=O)[O-]",
+                "CC1CCCN1.CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1.O=C(O)C=CC=C(O)C(=O)[O-]",
+                "CC1CCC[NH+]1C(C=C(O)C(=O)[O-])CC(=O)O.CCCCNC(N)=[NH2+].CCCC[N-]C(=N)N.CCc1ccccc1",
+                "CC1CCCN1.CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1.O=C(O)CC=CC(=O)C(=O)[O-]",
+                "CC1CCCN1.CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])CC=CC(=O)C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-2.0 (FWD)",
+                "-902.0 (BWD)",
+                "-850.0 (BWD)",
+                "-2.0 (BWD)"
+            ],
+            "Total_Score": -1756.0,
+            "Avg_Score": -439.0,
+            "time_s": 134.47
+        },
+        {
+            "Mechanism": [
+                "CC1CCCN1.CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])C=CC=C(O)C(=O)[O-]",
+                "CC1CCCN1.CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])C=CC=C(O)C(=O)O",
+                "CC1CCCN1.CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])C=CCC(=O)C(=O)O",
+                "CC1CCC[NH+]1C(CC(=O)[O-])CC(=O)C(=O)O.CCCCNC(=N)N.CCCCNC(=N)N.CCc1ccccc1",
+                "CC1CCCN1.CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])CC=CC(=O)C(=O)O",
+                "CC1CCCN1.CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.O=C([O-])CC=CC(=O)C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-2.0 (FWD)",
+                "-454.0 (BWD)",
+                "-902.0 (BWD)",
+                "-500.0 (BWD)",
+                "-2.0 (BWD)"
+            ],
+            "Total_Score": -1860.0,
+            "Avg_Score": -372.0,
+            "time_s": 134.47
+        }
+    ],
+    "821_1": [
+        {
+            "Mechanism": [
+                "*C(N)C(=O)NC(*)C(=O)O.CCC(=O)O.CCC(=O)[O-].O",
+                "*C(NC(O)(O)C(*)N)C(=O)O.CCC(=O)O.CCC(=O)[O-]",
+                "*C(N)C(=O)O.*C(N)C(=O)O.CCC(=O)O.CCC(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-256.0 (FWD)",
+                "-454.0 (FWD)"
+            ],
+            "Total_Score": -710.0,
+            "Avg_Score": -355.0,
+            "time_s": 28.18
+        }
+    ],
+    "976_1": [
+        {
+            "Mechanism": [
+                "CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCSC.CCc1c[nH]c2ccccc12.CCc1c[nH]c2ccccc12.CCc1c[nH]cn1.CCc1ccc(O)cc1.O.OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O",
+                "CCC(=O)OC1C(CO)OC(O)C(O)C1O.CCC(=O)[O-].CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCSC.CCc1c[nH]c2ccccc12.CCc1c[nH]c2ccccc12.CCc1c[nH]cn1.CCc1ccc(O)cc1.O.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(=O)[O-].CCC(=O)[O-].CCC(O)(O)OC1C(CO)OC(O)C(O)C1O.CCCCNC(N)=[NH2+].CCCSC.CCc1c[nH]c2ccccc12.CCc1c[nH]c2ccccc12.CCc1c[nH]cn1.CCc1ccc(O)cc1.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCSC.CCc1c[nH]c2ccccc12.CCc1c[nH]c2ccccc12.CCc1c[nH]cn1.CCc1ccc(O)cc1.OCC1OC(O)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "96.0 (FWD)",
+                "-58.0 (FWD)",
+                "-454.0 (FWD)"
+            ],
+            "Total_Score": -416.0,
+            "Avg_Score": -138.67,
+            "time_s": 596.0
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCSC.CCc1c[nH]c2ccccc12.CCc1c[nH]c2ccccc12.CCc1c[nH]cn1.CCc1ccc(O)cc1.O.OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O",
+                "CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCSC.CCc1c[nH]c2ccccc12.CCc1c[nH]c2ccccc12.CCc1c[nH]cn1.CCc1ccc(O)cc1.OCC(O)C(O)C(O)C(O)C(O)OC1C(CO)OC(O)C(O)C1O",
+                "CCC(=O)O.CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCSC.CCc1c[n-]cn1.CCc1c[nH]c2ccccc12.CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.OCC(O)C(O)C(O)C(O)C(O)OC1C(CO)OC(O)C(O)C1O",
+                "CCC(=O)O.CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCn1cc(CC)c2ccccc21.CCc1c[nH]c2ccccc12.CCc1c[nH]cn1.CCc1ccc(O)cc1.C[S-].OCC(O)C(O)C(O)C(O)C(O)OC1C(CO)OC(O)C(O)C1O",
+                "CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCn1cc(CC)c2ccccc21.CCc1c[nH]c2ccccc12.CCc1c[nH]cn1.CCc1ccc(O)cc1.CSC(O)C(O)C(O)C(O)C(O)CO.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCn1cc(CC)c2ccccc21.CCc1c[nH]c2ccccc12.CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.C[S-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O",
+                "CCC(=O)O.CCC(=O)[O-].CCC(=O)[O-].CCC(=O)[O-].CCCCNC(N)=[NH2+].CCCSC.CCc1c[nH]c2ccccc12.CCc1c[nH]c2ccccc12.CCc1c[nH]cn1.CCc1ccc(O)cc1.OCC1OC(O)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-306.0 (FWD)",
+                "0.0 (FWD)",
+                "100.0 (FWD)",
+                "-902.0 (BWD)",
+                "-502.0 (BWD)",
+                "100.0 (BWD)"
+            ],
+            "Total_Score": -1510.0,
+            "Avg_Score": -251.67,
+            "time_s": 596.0
+        }
+    ],
+    "343_1": [
+        {
+            "Mechanism": [
+                "CC(=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])CC(=O)[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "CC(=CC(O)(O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])CC(=O)[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "CC1(CC(=O)[O-])CC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC2OC(n3cnc4c(N)ncnc43)C(O)C2OP(=O)([O-])[O-])O1.CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "CC(O)(CC(=O)[O-])CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-58.0 (FWD)",
+                "496.0 (FWD)",
+                "942.0 (BWD)"
+            ],
+            "Total_Score": 1380.0,
+            "Avg_Score": 460.0,
+            "time_s": 225.98
+        }
+    ],
+    "548_1": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)O.CCc1c[nH]cn1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)O.CCc1c[nH]cn1.OC1COC(O)C(O)C1O.OC1COC(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.OC1COC(O)C(O)C1O.OC1COC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-4.0 (FWD)",
+                "-504.0 (FWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -508.0,
+            "Avg_Score": -169.33,
+            "time_s": 179.6
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)O.CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]cn1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)O.CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]cn1.OC1COC(O)C(O)C1O.OC1COC(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.OC1COC(O)C(O)C1O.OC1COC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "-504.0 (FWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -504.0,
+            "Avg_Score": -168.0,
+            "time_s": 179.6
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)O.CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]cn1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)O.CCC(N)=O.CCCC(=O)O.CCCC(=O)O.CCc1c[n-]cn1.O.OC1COC(OC2COC(O)C(O)C2O)C(O)C1O",
+                "CCC(=O)O.CCC(N)=O.CCCC(=O)O.CCCC(=O)O.CCc1c[n-]cn1.OC1COC(O)C(O)C1O.OC1COC(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)O.CCc1c[n-]c[nH+]1.OC1COC(O)C(O)C1O.OC1COC(O)C(O)C1O",
+                "CCC(=O)[O-].CCC(N)=O.CCCC(=O)O.CCCC(=O)[O-].CCc1c[nH]c[nH+]1.OC1COC(O)C(O)C1O.OC1COC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)",
+                "-504.0 (FWD)",
+                "0.0 (BWD)",
+                "-202.0 (BWD)"
+            ],
+            "Total_Score": -706.0,
+            "Avg_Score": -141.2,
+            "time_s": 179.6
+        }
+    ],
+    "684_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 239.15
+        }
+    ],
+    "658_1": [
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].CCCCNC(N)=[NH2+].O.OCC1OC(OCC2OC(OCC3OC(O)C(O)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].CCCCNC(N)=[NH2+].O.OCC(O)C1OC(OCC2OC(OCC3OC(O)C(O)C(O)C3O)C(O)C(O)C2O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].CCCCNC(N)=[NH2+].OCC(O)C(O)C(O)C(O)C(O)OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].CCCCNC(N)=[NH2+].O=CC(O)C(O)C(O)C(O)CO.OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].CCCCNC(N)=[NH2+].OCC1OC(O)C(O)C(O)C1O.OCC1OC(OCC2OC(O)C(O)C(O)C2O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "700.0 (FWD)",
+                "-504.0 (FWD)",
+                "-256.0 (FWD)",
+                "-454.0 (FWD)"
+            ],
+            "Total_Score": -514.0,
+            "Avg_Score": -128.5,
+            "time_s": 165.4
+        }
+    ],
+    "654_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 313.95
+        }
+    ],
+    "499_1": [
+        {
+            "Mechanism": [
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)=[N+](C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CC=C(O)N(C)C(C)C.C[NH2+]C(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(O)=[N+](C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-454.0 (FWD)",
+                "-252.0 (FWD)",
+                "-1254.0 (FWD)",
+                "-454.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": -1318.0,
+            "Avg_Score": -219.67,
+            "time_s": 249.27
+        },
+        {
+            "Mechanism": [
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)=[N+](C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)[nH+]cnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(=O)N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC(CC(=O)N(C)C(C)C)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)[NH2+]CC[S-].CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)N(C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-454.0 (FWD)",
+                "-202.0 (FWD)",
+                "-904.0 (FWD)",
+                "-904.0 (BWD)",
+                "-206.0 (BWD)",
+                "-256.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": -1830.0,
+            "Avg_Score": -228.75,
+            "time_s": 249.27
+        }
+    ],
+    "192_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 176.61
+        }
+    ],
+    "335_1": [
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CC[S-].CC[S-].[NH3+]C(CC(=O)[O-])C(=O)O",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCSC([O-])(O)CC([NH3+])C(=O)[O-].CC[S-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-2.0 (FWD)",
+                "-656.0 (BWD)",
+                "-54.0 (BWD)"
+            ],
+            "Total_Score": -712.0,
+            "Avg_Score": -237.33,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].NC(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCSC([O-])(O)CC([NH3+])C(=O)[O-].CC[S-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-8.0 (FWD)",
+                "-260.0 (BWD)",
+                "-54.0 (BWD)"
+            ],
+            "Total_Score": -322.0,
+            "Avg_Score": -107.33,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCSC([O-])(O)CC([NH3+])C(=O)[O-].CC[S-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-2.0 (FWD)",
+                "-254.0 (BWD)",
+                "-54.0 (BWD)"
+            ],
+            "Total_Score": -310.0,
+            "Avg_Score": -103.33,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(=N)N.CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-56.0 (FWD)",
+                "-250.0 (FWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -306.0,
+            "Avg_Score": -102.0,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCS.N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-56.0 (FWD)",
+                "-454.0 (FWD)",
+                "-110.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -620.0,
+            "Avg_Score": -155.0,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCS.NC(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-56.0 (FWD)",
+                "-256.0 (FWD)",
+                "-6.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -318.0,
+            "Avg_Score": -79.5,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-56.0 (FWD)",
+                "-2.0 (FWD)",
+                "-58.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -116.0,
+            "Avg_Score": -29.0,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)O",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)O",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-2.0 (FWD)",
+                "-56.0 (FWD)",
+                "-58.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -116.0,
+            "Avg_Score": -29.0,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCC[NH+]=C(N)[NH3+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)N.CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(=N)N.CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)",
+                "0.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCC[NH+]=C(N)[NH3+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(=N)[NH3+].CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(=N)N.CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (FWD)",
+                "0.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)O",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].NC(CC(=O)[O-])C(=O)O",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCSC([O-])(O)CC(N)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCSC([O-])(O)CC([NH3+])C(=O)[O-].CC[S-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-2.0 (FWD)",
+                "-6.0 (FWD)",
+                "-656.0 (BWD)",
+                "-506.0 (BWD)",
+                "-54.0 (BWD)"
+            ],
+            "Total_Score": -1224.0,
+            "Avg_Score": -244.8,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CC[S-].CC[S-].[NH3+]C(CC(=O)[O-])C(=O)O",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CC[S-].CC[S-].[NH3+]C(CC(=O)O)C(=O)O",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CC[S-].CC[S-].[NH3+]C1CC([O-])(O)OC1=O",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCSC([O-])(O)CC([NH3+])C(=O)[O-].CC[S-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-2.0 (FWD)",
+                "-2.0 (FWD)",
+                "-254.0 (BWD)",
+                "-504.0 (BWD)",
+                "-54.0 (BWD)"
+            ],
+            "Total_Score": -816.0,
+            "Avg_Score": -163.2,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].NC(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CCS.NC(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CCS.[NH3+][C-](CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-8.0 (FWD)",
+                "-202.0 (FWD)",
+                "-256.0 (BWD)",
+                "-256.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -722.0,
+            "Avg_Score": -144.4,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].NC(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCS.CC[S-].NC(CC(=O)O)C(=O)O",
+                "CC(C)O.CC(C)O.CCCCCN.CCCCNC(N)=[NH2+].CCSC([O-])(O)CC([NH3+])C(=O)O.CC[S-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CC[S-].CC[S-].[NH3+]C1CC([O-])(O)OC1=O",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCSC([O-])(O)CC([NH3+])C(=O)[O-].CC[S-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-8.0 (FWD)",
+                "-2.0 (FWD)",
+                "-260.0 (BWD)",
+                "-500.0 (BWD)",
+                "-504.0 (BWD)",
+                "-54.0 (BWD)"
+            ],
+            "Total_Score": -1328.0,
+            "Avg_Score": -221.33,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCS.N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CCS.O=C([O-])C=CC(=O)O.[NH2-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(=N)N.CCS.CCS.N.O=C([O-])C=CC(=O)O",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(=N)N.CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)O",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(=N)N.CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-56.0 (FWD)",
+                "-454.0 (FWD)",
+                "-404.0 (FWD)",
+                "-200.0 (FWD)",
+                "-454.0 (BWD)",
+                "-58.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -1626.0,
+            "Avg_Score": -232.29,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCC[NH+]=C(N)[NH3+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)[NH3+].CCS.CC[S-].N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)[NH3+].CCS.CCS.O=C([O-])C=CC(=O)[O-].[NH2-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)N.CCS.CCS.N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)N.CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCN=C(N)N.CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "-110.0 (FWD)",
+                "-402.0 (FWD)",
+                "-200.0 (FWD)",
+                "-454.0 (BWD)",
+                "-56.0 (BWD)",
+                "200.0 (BWD)"
+            ],
+            "Total_Score": -1022.0,
+            "Avg_Score": -146.0,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCC[NH+]=C(N)[NH3+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)[NH3+].CCS.CC[S-].N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)N.CCS.CC[S-].O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)N.CCS.CCS.N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)N.CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCN=C(N)N.CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "-110.0 (FWD)",
+                "-200.0 (FWD)",
+                "-200.0 (BWD)",
+                "-454.0 (BWD)",
+                "-56.0 (BWD)",
+                "200.0 (BWD)"
+            ],
+            "Total_Score": -820.0,
+            "Avg_Score": -117.14,
+            "time_s": 132.22
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCCN.CCCC[NH+]=C(N)[NH3+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)[NH3+].CCS.CC[S-].N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)N.CCS.CC[S-].N.O=C([O-])C=CC(=O)O",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)N.CCS.CCS.N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCC[NH+]=C(N)N.CCS.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCN=C(N)N.CCS.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CCCCC[NH3+].CCCCNC(N)=[NH2+].CCS.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "-110.0 (FWD)",
+                "-2.0 (FWD)",
+                "-2.0 (BWD)",
+                "-454.0 (BWD)",
+                "-56.0 (BWD)",
+                "200.0 (BWD)"
+            ],
+            "Total_Score": -424.0,
+            "Avg_Score": -60.57,
+            "time_s": 132.22
+        }
+    ],
+    "831_1": [
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OC2C(O)C(O)OC(CO)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC(O)C(O)C(O)C(O)C(O)OC1C(O)C(O)OC(CO)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)C(O)CO.OCC1OC(O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-454.0 (FWD)",
+                "-58.0 (BWD)"
+            ],
+            "Total_Score": -620.0,
+            "Avg_Score": -206.67,
+            "time_s": 83.58
+        },
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OC2C(O)C(O)OC(CO)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC(O)C(O)C(OC1OC(CO)C(O)C(O)C1O)C(O)C(O)O",
+                "CCCC(=O)OC(C(O)C(O)O)C(O)C(O)CO.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O",
+                "CCCC(=O)[O-].CCCC(O)(OC1OC(CO)C(O)C(O)C1O)OC(C(O)C(O)O)C(O)C(O)CO",
+                "CCCC(=O)OC1OC(CO)C(O)C(O)C1O.CCCC(=O)[O-].OCC(O)C(O)C(O)C(O)C(O)O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC(O)C(O)C(O)C(O)C(O)OC1OC(CO)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)C(O)CO.OCC1OC(O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-300.0 (FWD)",
+                "548.0 (FWD)",
+                "-454.0 (FWD)",
+                "-104.0 (BWD)",
+                "-652.0 (BWD)",
+                "-58.0 (BWD)"
+            ],
+            "Total_Score": -1128.0,
+            "Avg_Score": -161.14,
+            "time_s": 83.58
+        },
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OC2C(O)C(O)OC(CO)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC(O)C(O)C(O)C(O)C(O)OC1C(O)C(O)OC(CO)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(OC(O)C(O)C(O)C(O)C(O)CO)C(O)C(O)CO",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)C(O)CO.O=CC(O)C(O)C(O)C(O)CO",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)C(O)COC(O)C(O)C(O)C(O)C(O)CO",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC(O)C(O)C(O)C(O)C(O)OCC1OC(O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].O=CC(O)C(O)C(O)C(O)CO.OCC1OC(O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-58.0 (FWD)",
+                "-454.0 (FWD)",
+                "-256.0 (FWD)",
+                "-58.0 (BWD)",
+                "150.0 (BWD)",
+                "-58.0 (BWD)"
+            ],
+            "Total_Score": -842.0,
+            "Avg_Score": -120.29,
+            "time_s": 83.58
+        }
+    ],
+    "726_2": [
+        {
+            "Mechanism": [
+                "*C(N)=O.CCCCC[NH3+].CCO.CCO.O",
+                "*C(N)(O)OCC.CCCCC[NH3+].CCO.O",
+                "*C(=[NH2+])O.CCCCCN.CCO.CCO.O",
+                "*C(N)(O)O.CCCCC[NH3+].CCO.CCO",
+                "*C(=O)O.CCCCC[NH3+].CCO.CCO.N"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-252.0 (FWD)",
+                "-650.0 (FWD)",
+                "-852.0 (FWD)",
+                "-454.0 (FWD)"
+            ],
+            "Total_Score": -2208.0,
+            "Avg_Score": -552.0,
+            "time_s": 34.52
+        }
+    ],
+    "350_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 266.55
+        }
+    ],
+    "550_1": [
+        {
+            "Mechanism": [
+                "CC(=O)C(=O)[O-].CCCC(=O)[O-].CCCCC[NH3+].CCCCNC(N)=[NH2+].O=CC(O)COP(=O)([O-])[O-]",
+                "CCCC(=O)[O-].CCCCC[NH2+]C(C)(O)C(=O)[O-].CCCCNC(N)=[NH2+].O=CC(O)COP(=O)([O-])[O-]",
+                "CCCC(=O)O.CCCCCNC(C)(OC(O)C(O)COP(=O)([O-])[O-])C(=O)[O-].CCCCNC(N)=[NH2+]",
+                "C=C(OC(O)C(O)COP(=O)([O-])[O-])C(=O)[O-].CCCC(=O)O.CCCCCN.CCCCNC(N)=[NH2+]",
+                "CCCC(=O)O.CCCCCN.CCCCNC(N)=[NH2+].O=C([O-])C(=O)CC(O)C(O)COP(=O)([O-])[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-54.0 (FWD)",
+                "-856.0 (FWD)",
+                "-504.0 (FWD)",
+                "-950.0 (FWD)"
+            ],
+            "Total_Score": -2364.0,
+            "Avg_Score": -591.0,
+            "time_s": 105.14
+        },
+        {
+            "Mechanism": [
+                "CC(=O)C(=O)[O-].CCCC(=O)[O-].CCCCC[NH3+].CCCCNC(N)=[NH2+].O=CC(O)COP(=O)([O-])[O-]",
+                "CCCC(=O)[O-].CCCCC[NH2+]C(C)(O)C(=O)[O-].CCCCNC(N)=[NH2+].O=CC(O)COP(=O)([O-])[O-]",
+                "CCCC(=O)O.CCCCCNC(C)(OC(O)C(O)COP(=O)([O-])[O-])C(=O)[O-].CCCCNC(N)=[NH2+]",
+                "C=C(NCCCCC)C(=O)[O-].CCCC(=O)O.CCCCNC(N)=[NH2+].O=P([O-])([O-])OCC(O)C(O)O",
+                "CCCC(=O)O.CCCCCNC(O)(CC(O)C(O)COP(=O)([O-])[O-])C(=O)[O-].CCCCNC(N)=[NH2+]",
+                "CCCC(=O)O.CCCCCN.CCCCNC(N)=[NH2+].O=C([O-])C(=O)CC(O)C(O)COP(=O)([O-])[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-54.0 (FWD)",
+                "-856.0 (FWD)",
+                "-504.0 (FWD)",
+                "-1000.0 (FWD)",
+                "-54.0 (BWD)"
+            ],
+            "Total_Score": -2468.0,
+            "Avg_Score": -493.6,
+            "time_s": 105.14
+        },
+        {
+            "Mechanism": [
+                "CC(=O)C(=O)[O-].CCCC(=O)[O-].CCCCC[NH3+].CCCCNC(N)=[NH2+].O=CC(O)COP(=O)([O-])[O-]",
+                "C=C(O)C(=O)O.CCCC(=O)[O-].CCCCCN.CCCCNC(N)=[NH2+].O=CC(O)COP(=O)([O-])[O-]",
+                "C=C(O)C(=O)O.CCCC(=O)[O-].CCCCCNC(O)C(O)COP(=O)([O-])[O-].CCCCNC(N)=[NH2+]",
+                "CC(O)(O)C(=O)O.CCCC(=O)[O-].CCCCCN=CC(O)COP(=O)([O-])[O-].CCCCNC(N)=[NH2+]",
+                "CC(O)(O)C(=O)O.CCCC(=O)O.CCCCC[N-]C=C(O)COP(=O)([O-])[O-].CCCCNC(N)=[NH2+]",
+                "CC(O)(O)C(=O)[O-].CCCC(=O)O.CCCCCN=CC(O)COP(=O)([O-])[O-].CCCCNC(N)=[NH2+]",
+                "C=C(O)C(=O)[O-].CCCC(=O)O.CCCCCNC(O)C(O)COP(=O)([O-])[O-].CCCCNC(N)=[NH2+]",
+                "CCCC(=O)O.CCCCCNC(O)(CC(O)C(O)COP(=O)([O-])[O-])C(=O)[O-].CCCCNC(N)=[NH2+]",
+                "CCCC(=O)O.CCCCCN.CCCCNC(N)=[NH2+].O=C([O-])C(=O)CC(O)C(O)COP(=O)([O-])[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-60.0 (FWD)",
+                "-450.0 (FWD)",
+                "-558.0 (FWD)",
+                "-456.0 (FWD)",
+                "-458.0 (BWD)",
+                "-954.0 (BWD)",
+                "-800.0 (BWD)",
+                "-54.0 (BWD)"
+            ],
+            "Total_Score": -3790.0,
+            "Avg_Score": -473.75,
+            "time_s": 105.14
+        }
+    ],
+    "48_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 284.8
+        }
+    ],
+    "341_1": [
+        {
+            "Mechanism": [
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CC=C(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C.O",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-504.0 (FWD)",
+                "-904.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": -312.0,
+            "Avg_Score": -78.0,
+            "time_s": 233.9
+        },
+        {
+            "Mechanism": [
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)=[N+](C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(N)=O.CCCC(=O)O.CCCCCCCCC=CC=C(O)N(C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(O)=[N+](C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-454.0 (FWD)",
+                "-852.0 (FWD)",
+                "-1252.0 (BWD)",
+                "-454.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": -1916.0,
+            "Avg_Score": -319.33,
+            "time_s": 233.9
+        },
+        {
+            "Mechanism": [
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(=O)N(C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC([NH3+])=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)N(C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-256.0 (FWD)",
+                "-704.0 (BWD)",
+                "-402.0 (BWD)",
+                "-256.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": -522.0,
+            "Avg_Score": -87.0,
+            "time_s": 233.9
+        },
+        {
+            "Mechanism": [
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(O)(OC(C(=O)NCCC(=O)NCC[S-])C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])[NH+](C)C(C)C.CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(N)=O.CCCC(=O)[O-].CCCCCCCCC=CCC(=O)[NH+](C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC(CC(=O)N(C)C(C)C)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])N(C)C(C)C.CNC(C)C",
+                "CCC(N)=O.CCCC(=O)[O-].CCCCCCCCCC=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "296.0 (FWD)",
+                "-454.0 (FWD)",
+                "-904.0 (FWD)",
+                "-504.0 (BWD)",
+                "-256.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": -726.0,
+            "Avg_Score": -103.71,
+            "time_s": 233.9
+        }
+    ],
+    "529_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 107.97
+        }
+    ],
+    "388_1": [
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-700.0 (BWD)",
+                "-404.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1212.0,
+            "Avg_Score": -404.0,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)O.CCO.CCS.O=C([O-])[C-]=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-200.0 (BWD)",
+                "-404.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -820.0,
+            "Avg_Score": -205.0,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+][C-](CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS[C-](CC(=O)[O-])C(=O)[O-].[NH4+]",
+                "CC(C)O.CCO.CCS.O=C([O-])[C-]=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-452.0 (FWD)",
+                "-404.0 (BWD)",
+                "-450.0 (BWD)",
+                "-404.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1818.0,
+            "Avg_Score": -363.6,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)OC(CC(=O)[O-])C(=O)[O-].CCO.CC[S-].[NH4+]",
+                "CC(C)OC([CH-]C(=O)[O-])C(=O)[O-].CCO.CCS.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-504.0 (FWD)",
+                "-56.0 (FWD)",
+                "-850.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1626.0,
+            "Avg_Score": -325.2,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCSC([CH-]C(=O)[O-])C(=O)[O-].[NH4+]",
+                "CC(C)O.CCO.CCS.O=C([O-])[C-]=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-56.0 (FWD)",
+                "-304.0 (BWD)",
+                "-450.0 (BWD)",
+                "-404.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1322.0,
+            "Avg_Score": -264.4,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.NC(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCSC(CC(=O)[O-])C(=O)[O-].N",
+                "CC(C)O.CCO.CCS.N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-6.0 (FWD)",
+                "-300.0 (FWD)",
+                "-500.0 (BWD)",
+                "-404.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1318.0,
+            "Avg_Score": -263.6,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.NC(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCOC(CC(=O)[O-])C(=O)[O-].CCS.N",
+                "CC(C)[O-].CCOC(CC(=O)[O-])C(=O)[O-].CCS.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "exo"
+            ],
+            "Scores": [
+                "-6.0 (FWD)",
+                "-300.0 (FWD)",
+                "-404.0 (BWD)",
+                "-500.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1318.0,
+            "Avg_Score": -263.6,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)OC(CC(=O)[O-])C(=O)[O-].CCO.CC[S-].[NH4+]",
+                "CC(C)OC(CC(=O)[O-])C(=O)[O-].CCO.CCS.N",
+                "CC(C)OC([CH-]C(=O)[O-])C(=O)[O-].CCO.CCS.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-504.0 (FWD)",
+                "-402.0 (FWD)",
+                "-454.0 (BWD)",
+                "-850.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -2426.0,
+            "Avg_Score": -404.33,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+][C-](CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].[NH3+][C-](CC(=O)[O-])C(=O)O",
+                "CC(C)[O-].CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)O",
+                "CC(C)[O-].CCO.CC[S-].O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-452.0 (FWD)",
+                "-2.0 (FWD)",
+                "-454.0 (BWD)",
+                "-504.0 (BWD)",
+                "-2.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1522.0,
+            "Avg_Score": -253.67,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+][C-](CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].[NH3+][C-](CC(=O)O)C(=O)[O-]",
+                "CC(C)[O-].CCO.CC[S-].[NH3+]C(CC(=O)O)C(=O)[O-]",
+                "CC(C)[O-].CCO.CC[S-].O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-452.0 (FWD)",
+                "-2.0 (FWD)",
+                "-454.0 (BWD)",
+                "-504.0 (BWD)",
+                "-2.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1522.0,
+            "Avg_Score": -253.67,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.NC(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].NC(CC(=O)[O-])C(=O)O",
+                "CC(C)[O-].CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)O",
+                "CC(C)[O-].CCO.CC[S-].O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-6.0 (FWD)",
+                "-2.0 (FWD)",
+                "-206.0 (BWD)",
+                "-504.0 (BWD)",
+                "-2.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -828.0,
+            "Avg_Score": -138.0,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.NC(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCSC(CC(=O)[O-])C(=O)[O-].N",
+                "CC(C)OC(CC(=O)O)C(=O)[O-].CCO.CC[S-].N",
+                "CC(C)O[C-](CC(=O)O)C(=O)[O-].CCO.CC[S-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])[C-]=CC(=O)O.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "exo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-6.0 (FWD)",
+                "-300.0 (FWD)",
+                "-506.0 (FWD)",
+                "-652.0 (BWD)",
+                "-650.0 (BWD)",
+                "-206.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -2428.0,
+            "Avg_Score": -346.86,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.NC(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCSC(CC(=O)[O-])C(=O)[O-].N",
+                "CC(C)O.CCO.CCSC(CC(=O)O)C(=O)[O-].[NH2-]",
+                "CC(C)O.CCO.CCSC(C=C([O-])O)C(=O)[O-].N",
+                "CC(C)O.CCO.CCS.N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-6.0 (FWD)",
+                "-300.0 (FWD)",
+                "-206.0 (FWD)",
+                "-458.0 (BWD)",
+                "-454.0 (BWD)",
+                "-404.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1936.0,
+            "Avg_Score": -276.57,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+][C-]([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].[NH3+]C([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)[O-].CCO.CC[S-].[NH3+]C(CC(=O)O)C(=O)[O-]",
+                "CC(C)[O-].CCO.CC[S-].O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-56.0 (FWD)",
+                "-256.0 (FWD)",
+                "-250.0 (FWD)",
+                "-454.0 (BWD)",
+                "-504.0 (BWD)",
+                "-2.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1630.0,
+            "Avg_Score": -232.86,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)OC(CC(=O)[O-])C(=O)[O-].CCO.CC[S-].[NH4+]",
+                "CC(C)OC([CH-]C(=O)O)C(=O)[O-].CCO.CC[S-].[NH4+]",
+                "CC(C)O.CCO.CCSC([CH-]C(=O)[O-])C(=O)[O-].[NH4+]",
+                "CC(C)O.CCO.CCS.O=C([O-])[C-]=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-504.0 (FWD)",
+                "-58.0 (FWD)",
+                "298.0 (BWD)",
+                "-450.0 (BWD)",
+                "-404.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1334.0,
+            "Avg_Score": -190.57,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.NC(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCOC(CC(=O)[O-])C(=O)[O-].CCS.N",
+                "CC(C)O.CCOC(CC(=O)O)C(=O)[O-].CC[S-].N",
+                "CC(C)[O-].CCOC(CC(=O)O)C(=O)[O-].CC[S-].[NH4+]",
+                "CC(C)[O-].CCO.CC[S-].O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-6.0 (FWD)",
+                "-300.0 (FWD)",
+                "-2.0 (FWD)",
+                "-404.0 (BWD)",
+                "-500.0 (BWD)",
+                "-2.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1322.0,
+            "Avg_Score": -188.86,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+][C-]([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].[NH3+]C([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].N.O=C([O-])C=CC(=O)O",
+                "CC(C)O.CCO.CCS.N.O=C([O-])C=CC(=O)[O-]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-56.0 (FWD)",
+                "-256.0 (FWD)",
+                "-250.0 (FWD)",
+                "-454.0 (FWD)",
+                "398.0 (BWD)",
+                "-404.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1130.0,
+            "Avg_Score": -161.43,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)OC(CC(=O)[O-])C(=O)[O-].CCO.CC[S-].[NH4+]",
+                "CC(C)O[C-](CC(=O)[O-])C(=O)O.CCO.CC[S-].[NH4+]",
+                "CC(C)OC(CC(=O)[O-])C(=O)O.CCO.CC[S-].N",
+                "CC(C)[O-].CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)O",
+                "CC(C)[O-].CCO.CC[S-].O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-504.0 (FWD)",
+                "-256.0 (FWD)",
+                "-454.0 (FWD)",
+                "-304.0 (BWD)",
+                "-504.0 (BWD)",
+                "-2.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -2240.0,
+            "Avg_Score": -280.0,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.NC(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCSC(CC(=O)[O-])C(=O)[O-].N",
+                "CC(C)O.CCO.CCS[C-](CC(=O)O)C(=O)[O-].N",
+                "CC(C)O.CCO.CCS[C-]([CH-]C(=O)O)C(=O)[O-].[NH4+]",
+                "CC(C)O.CCO.CCS[C-](CC(=O)[O-])C(=O)[O-].[NH4+]",
+                "CC(C)O.CCO.CCS.O=C([O-])[C-]=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-6.0 (FWD)",
+                "-300.0 (FWD)",
+                "-256.0 (FWD)",
+                "-256.0 (FWD)",
+                "-58.0 (BWD)",
+                "-450.0 (BWD)",
+                "-404.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1838.0,
+            "Avg_Score": -229.75,
+            "time_s": 38.8
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCO.CC[S-].[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CCO.CCS.[NH3+][C-]([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CCO.CC[S-].[NH3+]C([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CCOC([CH-]C(=O)O)C(=O)[O-].CC[S-].[NH4+]",
+                "CC(C)[O-].CCOC(CC(=O)O)C(=O)[O-].CC[S-].[NH4+]",
+                "CC(C)[O-].CCO.CC[S-].O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)[O-].CCO.CCS.O=C([O-])C=CC(=O)[O-].[NH4+]",
+                "CC(C)[O-].CCO.CCS.[NH3+]C(CC(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-56.0 (FWD)",
+                "-256.0 (FWD)",
+                "-250.0 (FWD)",
+                "-102.0 (FWD)",
+                "-454.0 (BWD)",
+                "-500.0 (BWD)",
+                "-2.0 (BWD)",
+                "-108.0 (BWD)"
+            ],
+            "Total_Score": -1728.0,
+            "Avg_Score": -216.0,
+            "time_s": 38.8
+        }
+    ],
+    "653_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 216.42
+        }
+    ],
+    "396_1": [
+        {
+            "Mechanism": [
+                "*C(N)C(=O)NC(*)C(=O)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCO.CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O.O",
+                "*C(NC(O)(O)C(*)N)C(=O)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCO.CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O",
+                "*C(N)C(=O)O.*C(N)C(=O)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCO.CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-256.0 (FWD)",
+                "-454.0 (FWD)"
+            ],
+            "Total_Score": -710.0,
+            "Avg_Score": -355.0,
+            "time_s": 101.46
+        },
+        {
+            "Mechanism": [
+                "*C(N)C(=O)NC(*)C(=O)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCO.CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O.O",
+                "*C(NC(O)(O)C(*)N)C(=O)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCO.CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O",
+                "*C(N)C(=O)O.*C(N)C(O)(O)OCC.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O",
+                "*C(N)C(=O)O.*C(N)C(=O)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CCO.CCc1c[nH]c2ccccc12.CCc1ccc(O)cc1.CNC(C)C(N)=O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-256.0 (FWD)",
+                "-500.0 (FWD)",
+                "-252.0 (BWD)"
+            ],
+            "Total_Score": -1008.0,
+            "Avg_Score": -336.0,
+            "time_s": 101.46
+        }
+    ],
+    "329_1": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCCC[NH3+].CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)[O-].CCCCC[NH2+]C1(O)C(C)OC(OP(=O)([O-])OP(=O)([O-])OCC2OC(n3cc(C)c(=O)[nH]c3=O)CC2O)C(O)C1O.CCc1c[nH]cn1.CCc1ccc(O)cc1",
+                "CCC(=O)[O-].CCCCCN.CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)(O)OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)[O-].CCCCC[NH3+].CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-54.0 (FWD)",
+                "-252.0 (FWD)",
+                "200.0 (BWD)"
+            ],
+            "Total_Score": -106.0,
+            "Avg_Score": -35.33,
+            "time_s": 172.27
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCCC[NH3+].CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)O.CCCCCN.CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)[O-].CCCCCN.CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)[O-].CCCCC[NH3+].CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "0.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": 0.0,
+            "Avg_Score": 0.0,
+            "time_s": 172.27
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCCC[NH3+].CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)[O-].CCCCCN.CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)(O)OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)[O-].CCCCCN.CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)[O-].CCCCC[NH3+].CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "200.0 (FWD)",
+                "200.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": 400.0,
+            "Avg_Score": 133.33,
+            "time_s": 172.27
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCCC[NH3+].CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)[O-].CCCCC[NH2+]C1(O)C(C)OC(OP(=O)([O-])OP(=O)([O-])OCC2OC(n3cc(C)c(=O)[nH]c3=O)CC2O)C(O)C1O.CCc1c[nH]cn1.CCc1ccc(O)cc1",
+                "CCC(=O)[O-].CCCCCNC1(O)C(C)OC(OP(=O)([O-])OP(=O)([O-])OCC2OC(n3cc(C)c(=O)[nH]c3=O)CC2O)C(O)C1O.CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1",
+                "CCC(=O)[O-].CCCCCN.CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O",
+                "CCC(=O)[O-].CCCCC[NH3+].CCc1c[nH]cn1.CCc1ccc(O)cc1.Cc1cn(C2CC(O)C(COP(=O)([O-])OP(=O)([O-])OC3OC(C)C(=O)C(O)C3O)O2)c(=O)[nH]c1=O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-54.0 (FWD)",
+                "-402.0 (FWD)",
+                "-54.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -510.0,
+            "Avg_Score": -127.5,
+            "time_s": 172.27
+        }
+    ],
+    "827_1": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(CO)(OCC(O)C(O)C(O)C(O)(O)CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC(O)C(O)C(O)C(O)(CO)OC1(CO)OC(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-108.0 (FWD)",
+                "-504.0 (FWD)"
+            ],
+            "Total_Score": -720.0,
+            "Avg_Score": -240.0,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC12OCC(O1)C(O)C2O.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-358.0 (FWD)",
+                "-556.0 (BWD)",
+                "296.0 (BWD)"
+            ],
+            "Total_Score": -618.0,
+            "Avg_Score": -206.0,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.O=C(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-358.0 (FWD)",
+                "100.0 (FWD)",
+                "-454.0 (FWD)",
+                "-104.0 (BWD)"
+            ],
+            "Total_Score": -816.0,
+            "Avg_Score": -204.0,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O.O=C(CO)C(O)C(O)C(O)COC1(CO)OC(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)COC1(CO)OC(CO)C(O)C1O.O",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-256.0 (BWD)",
+                "-108.0 (BWD)",
+                "-104.0 (BWD)"
+            ],
+            "Total_Score": 80.0,
+            "Avg_Score": 20.0,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.O=C(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(CO)(OC(O)(CO)C(O)C(O)C(O)CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-358.0 (FWD)",
+                "100.0 (FWD)",
+                "-950.0 (FWD)",
+                "-108.0 (BWD)",
+                "-104.0 (BWD)"
+            ],
+            "Total_Score": -1420.0,
+            "Avg_Score": -284.0,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC(O)C(O)C(O)C(O)(CO)OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC(O)C(O)C(O)C1(CO)OCC2OC(CO)(O1)C(O)C2O",
+                "CCC(=O)[O-].CCCC(=O)O.O.O=C(CO)C(O)C(O)C(O)CO.OCC12OCC(O1)C(O)C2O",
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC12OCC(O1)C(O)C2O.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-504.0 (BWD)",
+                "-750.0 (BWD)",
+                "-58.0 (BWD)",
+                "296.0 (BWD)"
+            ],
+            "Total_Score": -1124.0,
+            "Avg_Score": -224.8,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(CO)(OCC(O)C(O)C(O)C(O)(O)CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC(O)C(O)C(O)C(O)(CO)OC1(CO)OC(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC(OC1(CO)OC(CO)C(O)C1O)C(O)C(O)C(O)(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(CO)OC1(CO)OC(CO)C(O)C1O.O",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-108.0 (FWD)",
+                "-108.0 (FWD)",
+                "-504.0 (BWD)",
+                "-504.0 (BWD)",
+                "-108.0 (BWD)",
+                "-104.0 (BWD)"
+            ],
+            "Total_Score": -1436.0,
+            "Avg_Score": -239.33,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.O=C(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)COC(O)(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(CO)(OC(O)(CO)C(O)C(O)C(O)CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-358.0 (FWD)",
+                "100.0 (FWD)",
+                "-256.0 (FWD)",
+                "-504.0 (BWD)",
+                "-108.0 (BWD)",
+                "-104.0 (BWD)"
+            ],
+            "Total_Score": -1230.0,
+            "Avg_Score": -205.0,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O.O=C(CO)C(O)C(O)C(O)COC1(CO)OC(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)COC(O)(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC(O)C(O)C(O)C1(CO)OCC2OC(CO)(O1)C(O)C2O",
+                "CCC(=O)[O-].CCCC(=O)O.O.O=C(CO)C(O)C(O)C(O)CO.OCC12OCC(O1)C(O)C2O",
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC12OCC(O1)C(O)C2O.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-108.0 (FWD)",
+                "-756.0 (BWD)",
+                "-750.0 (BWD)",
+                "-58.0 (BWD)",
+                "296.0 (BWD)"
+            ],
+            "Total_Score": -828.0,
+            "Avg_Score": -138.0,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.O=C(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(OC(O)(CO)C(O)C(O)C(O)CO)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(OC(O)(CO)C(O)C(O)C(O)CO)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-358.0 (FWD)",
+                "750.0 (FWD)",
+                "-256.0 (FWD)",
+                "-256.0 (BWD)",
+                "-108.0 (BWD)",
+                "-104.0 (BWD)"
+            ],
+            "Total_Score": -332.0,
+            "Avg_Score": -55.33,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.O=C(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1(O)OCC(O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O.O=C(CO)C(O)C(O)C(O)CO.OCC12OCC(O1)C(O)C2O",
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC12OCC(O1)C(O)C2O.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-358.0 (FWD)",
+                "750.0 (FWD)",
+                "-256.0 (FWD)",
+                "-306.0 (BWD)",
+                "-58.0 (BWD)",
+                "296.0 (BWD)"
+            ],
+            "Total_Score": 68.0,
+            "Avg_Score": 11.33,
+            "time_s": 147.57
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCC(=O)O.O.OCC1OC(CO)(OCC2OC(O)(CO)C(O)C2O)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.O=C(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(CO)OC(O)(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)O.O=C(CO)C(O)C(O)C(CO)OC(O)(CO)C(O)C(O)C(O)CO",
+                "CCC(=O)[O-].CCCC(=O)O.O.O=C(CO)C(O)C(O)C(CO)OC1(CO)OC(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(CO)OC1(CO)OC(CO)C(O)C1O.O",
+                "CCC(=O)[O-].CCCC(=O)OC(O)(CO)C(O)C(O)C(O)CO.OCC1OC(O)(CO)C(O)C1O",
+                "CCC(=O)[O-].CCCC(=O)O.OCC1OC(O)(CO)C(O)C1O.OCC1OC(O)(CO)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-358.0 (FWD)",
+                "100.0 (FWD)",
+                "-454.0 (FWD)",
+                "-256.0 (FWD)",
+                "-306.0 (BWD)",
+                "-256.0 (BWD)",
+                "-108.0 (BWD)",
+                "-104.0 (BWD)"
+            ],
+            "Total_Score": -1742.0,
+            "Avg_Score": -217.75,
+            "time_s": 147.57
+        }
+    ],
+    "825_2": [
+        {
+            "Mechanism": [
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2c1ncn2C1OC(CO)C(O)C1O.O",
+                "CCCC(=O)O.CCCCNC(N)=[NH2+].CNC(C)C(N)=O.N=c1nc[n-]c2c1ncn2C1OC(CO)C(O)C1O.O",
+                "CCCC(=O)O.CCCCNC(N)=[NH2+].CNC(C)C(N)=O.N=c1nc[n-]c2[n-]c[nH+]c12.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2[n-]cnc12.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2[nH]cnc12.OCC1OC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "796.0 (FWD)",
+                "-706.0 (FWD)",
+                "-610.0 (FWD)",
+                "-402.0 (BWD)"
+            ],
+            "Total_Score": -922.0,
+            "Avg_Score": -230.5,
+            "time_s": 94.68
+        },
+        {
+            "Mechanism": [
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2c1ncn2C1OC(CO)C(O)C1O.O",
+                "CCCC(=O)O.CCCCNC(N)=[NH2+].CNC(C)C(N)=O.N=c1nc[n-]c2c1ncn2C1OC(CO)C(O)C1O.O",
+                "CCCC(=O)O.CCCCNC(N)=[NH2+].CNC(C)C(N)=O.N=c1nc[n-]c2[n-]c[nH+]c12.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCCNC(=N)N.CNC(C)C(N)=O.N=c1nc[n-]c2[nH]c[nH+]c12.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCCNC(=N)N.CNC(C)C(N)=O.Nc1ncnc2[nH]cnc12.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2[nH]cnc12.OCC1OC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "796.0 (FWD)",
+                "-706.0 (FWD)",
+                "-200.0 (FWD)",
+                "-610.0 (FWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -720.0,
+            "Avg_Score": -144.0,
+            "time_s": 94.68
+        },
+        {
+            "Mechanism": [
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2c1ncn2C1OC(CO)C(O)C1O.O",
+                "CCCC(=O)O.CCCCNC(N)=[NH2+].CNC(C)C(N)=O.N=c1nc[n-]c2c1ncn2C1OC(CO)C(O)C1O.O",
+                "CCCC(=O)O.CCCCNC(N)=[NH2+].CNC(C)C(N)=O.N=c1nc[n-]c2[n-]c[nH+]c12.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCCNC(=N)N.CNC(C)C(N)=O.N=c1nc[n-]c2[nH]c[nH+]c12.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)O.CCCCNC(=N)N.CNC(C)C(N)=O.OCC1OC(O)C(O)C1O.[NH2+]=c1nc[n-]c2[n-]c[nH+]c12",
+                "CCCC(=O)[O-].CCCCNC(=N)N.CNC(C)C(N)=O.OCC1OC(O)C(O)C1O.[NH3+]c1ncnc2[n-]c[nH+]c12",
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2[n-]c[nH+]c12.OCC1OC(O)C(O)C1O",
+                "CCCC(=O)[O-].CCCCNC(N)=[NH2+].CNC(C)C(N)=O.Nc1ncnc2[nH]cnc12.OCC1OC(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "796.0 (FWD)",
+                "-706.0 (FWD)",
+                "-200.0 (FWD)",
+                "-404.0 (BWD)",
+                "-212.0 (BWD)",
+                "-2.0 (BWD)",
+                "-206.0 (BWD)"
+            ],
+            "Total_Score": -934.0,
+            "Avg_Score": -133.43,
+            "time_s": 94.68
+        }
+    ],
+    "148_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 174.2
+        }
+    ],
+    "71_4": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1ccn(C2CC(O)C(CO)O2)c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O=c1ccn(C(O)CC(O)C(O)CO)c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O=CCC(O)C(O)CO.O=c1cc[nH]c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O=c1cc[nH]c(=O)[nH]1.OCC1OC(O)CC1O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-306.0 (FWD)",
+                "-256.0 (FWD)",
+                "-256.0 (BWD)"
+            ],
+            "Total_Score": -818.0,
+            "Avg_Score": -272.67,
+            "time_s": 108.54
+        }
+    ],
+    "203_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 71.61
+        }
+    ],
+    "615_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 151.96
+        }
+    ],
+    "659_2": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 82.42
+        }
+    ],
+    "612_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 279.7
+        }
+    ],
+    "560_1": [
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OC2C(CO)OC(OC3C(CO)OC(OC4C(CO)OC(O)C(O)C4O)C(O)C3O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(OC2C(CO)OC(OC3C(CO)OC(O)C(O)C3O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)OC1OC(CO)C(O)C(O)C1O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O.OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "296.0 (FWD)",
+                "100.0 (FWD)",
+                "98.0 (BWD)"
+            ],
+            "Total_Score": 494.0,
+            "Avg_Score": 164.67,
+            "time_s": 183.61
+        },
+        {
+            "Mechanism": [
+                "CCCC(=O)O.CCCC(=O)[O-].O.OCC1OC(OC2C(CO)OC(OC3C(CO)OC(OC4C(CO)OC(O)C(O)C4O)C(O)C3O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(OC2C(CO)OC(OC3C(CO)OC(O)C(O)C3O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)OC1OC(CO)C(OC2OC(CO)C(O)C(O)C2O)C(O)C1O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(OC2OC(CO)C(OC3OC(CO)C(O)C(O)C3O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)OC1OC(CO)C(O)C(O)C1O.CCCC(=O)[O-].OCC1OC(O)C(O)C(O)C1O.OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O",
+                "CCCC(=O)O.CCCC(=O)[O-].OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O.OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "296.0 (FWD)",
+                "-104.0 (FWD)",
+                "300.0 (FWD)",
+                "-504.0 (BWD)",
+                "98.0 (BWD)"
+            ],
+            "Total_Score": 86.0,
+            "Avg_Score": 17.2,
+            "time_s": 183.61
+        }
+    ],
+    "874_1": [
+        {
+            "Mechanism": [
+                "CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.NC(=O)C1CCCN1.O=C([O-])CC(C=CC(=O)C(=O)[O-])C(=O)[O-]",
+                "CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1.NC(=O)C1CCC[NH2+]1.O=C([O-])CC(C=CC(=O)C(=O)[O-])C(=O)[O-]",
+                "CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1.NC(=O)C1CCC[NH+]1C(O)(C=CC(CC(=O)[O-])C(=O)[O-])C(=O)[O-]",
+                "CCCCNC(=N)N.CCCCNC(N)=[NH2+].CCc1ccccc1.NC(=O)C1CCCN1.O=C([O-])CC(=CC=C(O)C(=O)O)C(=O)[O-]",
+                "CCCCNC(N)=[NH2+].CCCCNC(N)=[NH2+].CCc1ccccc1.NC(=O)C1CCCN1.O=C([O-])CC(=CC=C(O)C(=O)[O-])C(=O)[O-]"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "200.0 (FWD)",
+                "-454.0 (FWD)",
+                "-1106.0 (FWD)",
+                "398.0 (BWD)"
+            ],
+            "Total_Score": -962.0,
+            "Avg_Score": -240.5,
+            "time_s": 135.54
+        }
+    ],
+    "680_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 130.31
+        }
+    ],
+    "659_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 272.37
+        }
+    ],
+    "344_1": [
+        {
+            "Mechanism": [
+                "*NC(CCCC[NH3+])C(*)=O.CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCC[NH2+]C(C)(O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(*)=O.CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCC[NH2+]C(C)(O)OC1C(OP(=O)([O-])[O-])C(COP(=O)([O-])OP(=O)([O-])OCC(C)(C)C(O)C(=O)NCCC(=O)NCCS)OC1n1cnc2c(N)ncnc21)C(*)=O.CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCC[NH2+]C(C)=O)C(*)=O.CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-256.0 (FWD)",
+                "300.0 (FWD)",
+                "648.0 (BWD)"
+            ],
+            "Total_Score": 692.0,
+            "Avg_Score": 230.67,
+            "time_s": 257.91
+        },
+        {
+            "Mechanism": [
+                "*NC(CCCC[NH3+])C(*)=O.CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCCN)C(*)=O.CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCC(=O)[O-].CNC(C)C.C[NH2+]C(C)C",
+                "*NC(CCCCNC(C)(O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(*)=O.CCC(=O)[O-].CNC(C)C.C[NH2+]C(C)C",
+                "*NC(CCCC[NH2+]C(C)=O)C(*)=O.CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(=O)[O-].CNC(C)C.C[NH2+]C(C)C",
+                "*NC(CCCC[NH2+]C(C)=O)C(*)=O.CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "198.0 (FWD)",
+                "-256.0 (FWD)",
+                "-656.0 (BWD)",
+                "198.0 (BWD)"
+            ],
+            "Total_Score": -516.0,
+            "Avg_Score": -129.0,
+            "time_s": 257.91
+        },
+        {
+            "Mechanism": [
+                "*NC(CCCC[NH3+])C(*)=O.CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCC[NH2+]C(C)(O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(*)=O.CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCC[NH+]=C(C)O)C(*)=O.CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCC[NH2+]C(C)(O)OC1C(OP(=O)([O-])[O-])C(COP(=O)([O-])OP(=O)([O-])OCC(C)(C)C(O)C(=O)NCCC(=O)NCCS)OC1n1cnc2c(N)ncnc21)C(*)=O.CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*NC(CCCC[NH2+]C(C)=O)C(*)=O.CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-256.0 (FWD)",
+                "-256.0 (FWD)",
+                "-454.0 (BWD)",
+                "648.0 (BWD)"
+            ],
+            "Total_Score": -318.0,
+            "Avg_Score": -79.5,
+            "time_s": 257.91
+        }
+    ],
+    "1_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 66.35
+        }
+    ],
+    "332_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 254.83
+        }
+    ],
+    "708_2": [
+        {
+            "Mechanism": [
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc(O)cc1.N.O=C([O-])C=Cc1ccccc1",
+                "CC(N)C1=NC(C)([NH3+])C(=O)N1CC(=O)O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1",
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "exo"
+            ],
+            "Scores": [
+                "-902.0 (FWD)",
+                "-902.0 (BWD)",
+                "498.0 (BWD)"
+            ],
+            "Total_Score": -1306.0,
+            "Avg_Score": -435.33,
+            "time_s": 129.0
+        },
+        {
+            "Mechanism": [
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CCc1ccc(OC2(C)N=C(C(C)N)N(CC(=O)O)C2=O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CCc1ccc(O)cc1.CCc1ccc(OC2(C)N=C(C(C)N)N(CC(=O)O)C2=O)cc1.N.O=C([O-])C=Cc1ccccc1",
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "100.0 (FWD)",
+                "-1204.0 (FWD)",
+                "98.0 (BWD)"
+            ],
+            "Total_Score": -1006.0,
+            "Avg_Score": -335.33,
+            "time_s": 129.0
+        },
+        {
+            "Mechanism": [
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CCc1ccc(OCC2N=C(C(C)N)N(CC(=O)O)C2=O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CCc1ccc(OCC2N=C(C(C)N)N(CC(=O)O)C2=O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]",
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "100.0 (FWD)",
+                "-504.0 (FWD)",
+                "-504.0 (FWD)"
+            ],
+            "Total_Score": -908.0,
+            "Avg_Score": -302.67,
+            "time_s": 129.0
+        },
+        {
+            "Mechanism": [
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CCc1ccc(OC2(C)N=C(C(C)N)N(CC(=O)O)C2=O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CCc1ccc(OC2(C)N=C(C(C)N)N(CC(=O)O)C2=O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]",
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "100.0 (FWD)",
+                "-504.0 (BWD)",
+                "100.0 (BWD)"
+            ],
+            "Total_Score": -304.0,
+            "Avg_Score": -101.33,
+            "time_s": 129.0
+        },
+        {
+            "Mechanism": [
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CC(N)C1=NC(C)([NH2+]C(Cc2ccccc2)C(=O)[O-])C(=O)N1CC(=O)O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1",
+                "CC(N)C1=NC(C)([NH3+])C(=O)N1CC(=O)O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1",
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "498.0 (FWD)",
+                "-504.0 (BWD)",
+                "498.0 (BWD)"
+            ],
+            "Total_Score": 492.0,
+            "Avg_Score": 164.0,
+            "time_s": 129.0
+        },
+        {
+            "Mechanism": [
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CC(N)C1=NC(C[NH2+]C(Cc2ccccc2)C(=O)[O-])C(=O)N1CC(=O)O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1",
+                "CC(N)C1=NC(C[NH3+])C(=O)N1CC(=O)O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1",
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "498.0 (FWD)",
+                "-504.0 (BWD)",
+                "498.0 (BWD)"
+            ],
+            "Total_Score": 492.0,
+            "Avg_Score": 164.0,
+            "time_s": 129.0
+        },
+        {
+            "Mechanism": [
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CCc1ccc(OCC2N=C(C(C)N)N(CC(=O)O)C2=O)cc1.CCc1ccc([O-])cc1.[NH3+]C(Cc1ccccc1)C(=O)[O-]",
+                "CCc1ccc(OCC2N=C(C(C)N)N(CC(=O)O)C2=O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]",
+                "CCc1ccc(OCC2N=C(C(C)NC(Cc3ccccc3)C(=O)[O-])N(CC(=O)O)C2=O)cc1.CCc1ccc([O-])cc1.[NH4+]",
+                "C=C1N=C(C(C)NC(Cc2ccccc2)C(=O)[O-])N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.[NH4+]",
+                "C=C1N=C(C(C)N)N(CC(=O)O)C1=O.CCc1ccc(O)cc1.CCc1ccc([O-])cc1.O=C([O-])C=Cc1ccccc1.[NH4+]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "100.0 (FWD)",
+                "-504.0 (FWD)",
+                "498.0 (FWD)",
+                "100.0 (BWD)",
+                "300.0 (BWD)"
+            ],
+            "Total_Score": 494.0,
+            "Avg_Score": 98.8,
+            "time_s": 129.0
+        }
+    ],
+    "982_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 95.14
+        }
+    ],
+    "79_2": [
+        {
+            "Mechanism": [
+                "CCCC(=O)[O-].CCCC(=O)[O-].Cc1cc2nc[nH]c2cc1C.O.O=C([O-])c1ccc[n+](C2OC(COP(=O)([O-])[O-])C(O)C2O)c1",
+                "CCCC(=O)[O-].CCCC(=O)[O-].Cc1cc2nc[nH]c2cc1C.O=C([O-])c1ccc[n+](C(O)C(O)C(O)C(O)COP(=O)([O-])[O-])c1",
+                "CCCC(=O)O.CCCC(=O)[O-].Cc1cc2nc[nH]c2cc1C.O=C([O-])c1cccnc1.O=CC(O)C(O)C(O)COP(=O)([O-])[O-]",
+                "CCCC(=O)O.CCCC(=O)[O-].Cc1cc2ncn(C(O)C(O)C(O)C(O)COP(=O)([O-])[O-])c2cc1C.O=C([O-])c1cccnc1",
+                "CCCC(=O)O.CCCC(=O)[O-].Cc1cc2ncn(C3OC(COP(=O)([O-])[O-])C(O)C3O)c2cc1C.O.O=C([O-])c1cccnc1",
+                "CCCC(=O)[O-].CCCC(=O)[O-].Cc1cc2ncn(C3OC(COP(=O)([O-])[O-])C(O)C3O)c2cc1C.O=C([O-])c1cccnc1.[OH3+]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "92.0 (FWD)",
+                "-852.0 (FWD)",
+                "-454.0 (BWD)",
+                "498.0 (BWD)",
+                "-402.0 (BWD)"
+            ],
+            "Total_Score": -1118.0,
+            "Avg_Score": -223.6,
+            "time_s": 110.47
+        }
+    ],
+    "941_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 414.98
+        }
+    ],
+    "950_1": [
+        {
+            "Mechanism": [
+                "CCO.Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)(Cl)Cl)cc1.NC(CCC(=O)NC(C[S-])C(=O)NCC(=O)O)C(=O)O",
+                "CCOCl.Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1.NC(CCC(=O)NC(C[S-])C(=O)NCC(=O)O)C(=O)O",
+                "CCO.Clc1ccc(C(Cl)(c2ccc(Cl)cc2)C(Cl)Cl)cc1.NC(CCC(=O)NC(C[S-])C(=O)NCC(=O)O)C(=O)O",
+                "CCO.ClC(Cl)=C(c1ccc(Cl)cc1)c1ccc(Cl)cc1.NC(CCC(=O)NC(CS)C(=O)NCC(=O)O)C(=O)O.[Cl-]",
+                "CCO.Cl.ClC(Cl)=C(c1ccc(Cl)cc1)c1ccc(Cl)cc1.NC(CCC(=O)NC(C[S-])C(=O)NCC(=O)O)C(=O)O"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-104.0 (FWD)",
+                "-300.0 (BWD)",
+                "-904.0 (BWD)",
+                "198.0 (BWD)"
+            ],
+            "Total_Score": -1110.0,
+            "Avg_Score": -277.5,
+            "time_s": 98.8
+        }
+    ],
+    "564_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 207.76
+        }
+    ],
+    "774_2": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 172.54
+        }
+    ],
+    "728_1": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCCCCCCCCCCCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1cnc[nH]1.CS",
+                "CCC(=O)[O-].CCCCCCCCCCCCCC(O)(SC)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1cnc[nH]1",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCC[S-].CCC(=O)[O-].CCCCCCCCCCCCCC(=O)SC.CCO.CCc1c[nH+]c[nH]1",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(=O)[O-].CCCCCCCCCCCCCC(=O)SC.CCO.CCc1cnc[nH]1"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-256.0 (FWD)",
+                "-852.0 (FWD)",
+                "-402.0 (BWD)"
+            ],
+            "Total_Score": -1510.0,
+            "Avg_Score": -503.33,
+            "time_s": 381.96
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCCCCCCCCCCCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1cnc[nH]1.CS",
+                "CCC(=O)[O-].CCCCCCCCCCCCCC(O)(SC)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1cnc[nH]1",
+                "CCC(=O)[O-].CCCCCCCCCCCCCC(O)(SC)SCC[N-]C(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1c[nH+]c[nH]1",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)[N-]CCS.CCC(=O)[O-].CCCCCCCCCCCCCC(=O)SC.CCO.CCc1c[nH+]c[nH]1",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(=O)[O-].CCCCCCCCCCCCCC(=O)SC.CCO.CCc1cnc[nH]1"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-256.0 (FWD)",
+                "-200.0 (BWD)",
+                "-256.0 (BWD)",
+                "-6.0 (BWD)"
+            ],
+            "Total_Score": -718.0,
+            "Avg_Score": -179.5,
+            "time_s": 381.96
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCCCCCCCCCCCCC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1cnc[nH]1.CS",
+                "CCC(=O)[O-].CCCCCCCCCCCCCC(O)(SC)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1cnc[nH]1",
+                "CCC(=O)[O-].CCCCCCCCCCCCC=C(O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1cnc[nH]1.CS",
+                "CCC(=O)[O-].CCCCCCCCCCCCC=C(O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1c[nH+]c[nH]1.C[S-]",
+                "CCC(=O)[O-].CCCCCCCCCCCCC=C(O)SCC[N-]C(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1c[nH+]c[nH]1.CS",
+                "CCC(=O)[O-].CCCCCCCCCCCCCC(O)(SC)SCC[N-]C(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCO.CCc1c[nH+]c[nH]1",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)[N-]CCS.CCC(=O)[O-].CCCCCCCCCCCCCC(=O)SC.CCO.CCc1c[nH+]c[nH]1",
+                "CC(C)(COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-])C(O)C(=O)NCCC(=O)NCCS.CCC(=O)[O-].CCCCCCCCCCCCCC(=O)SC.CCO.CCc1cnc[nH]1"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-256.0 (FWD)",
+                "-108.0 (FWD)",
+                "-402.0 (FWD)",
+                "400.0 (BWD)",
+                "-306.0 (BWD)",
+                "-256.0 (BWD)",
+                "-6.0 (BWD)"
+            ],
+            "Total_Score": -934.0,
+            "Avg_Score": -133.43,
+            "time_s": 381.96
+        }
+    ],
+    "217_1": [
+        {
+            "Mechanism": [
+                "CC(C)(O)C#N.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CCS.CCc1c[nH]cn1",
+                "CC(C)=O.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CCS.CCc1c[nH]c[nH+]1.[C-]#N",
+                "C#N.CC(C)=O.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CCS.CCc1c[nH]cn1"
+            ],
+            "Path": [
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-852.0 (FWD)",
+                "-200.0 (FWD)"
+            ],
+            "Total_Score": -1052.0,
+            "Avg_Score": -526.0,
+            "time_s": 111.62
+        },
+        {
+            "Mechanism": [
+                "CC(C)(O)C#N.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CCS.CCc1c[nH]cn1",
+                "CC(C)=O.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CCS.CCc1c[nH]c[nH+]1.[C-]#N",
+                "C#N.CC(C)=O.CC(C)O.CCC(=O)[O-].CCCCCN.CCO.CCS.CCc1c[nH]c[nH+]1",
+                "C#N.CC(C)=O.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CC[S-].CCc1c[nH]c[nH+]1",
+                "C#N.CC(C)=O.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CCS.CCc1c[nH]cn1"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-852.0 (FWD)",
+                "-200.0 (FWD)",
+                "0.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -1052.0,
+            "Avg_Score": -263.0,
+            "time_s": 111.62
+        },
+        {
+            "Mechanism": [
+                "CC(C)(O)C#N.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CCS.CCc1c[nH]cn1",
+                "CC(C)=O.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CCS.CCc1c[nH]c[nH+]1.[C-]#N",
+                "CC(C)=O.CC(C)O.CCC(=O)O.CCCCCN.CCO.CCS.CCc1c[nH]c[nH+]1.[C-]#N",
+                "CC(C)O.CCC(=O)O.CCCCC[NH2+]C(C)(C)O.CCO.CCS.CCc1c[nH]cn1.[C-]#N",
+                "CC(C)=O.CC(C)O.CCC(=O)O.CCCCC[NH3+].CCO.CCS.CCc1c[nH]cn1.[C-]#N",
+                "C#N.CC(C)=O.CC(C)O.CCC(=O)[O-].CCCCC[NH3+].CCO.CCS.CCc1c[nH]cn1"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-852.0 (FWD)",
+                "0.0 (FWD)",
+                "-456.0 (BWD)",
+                "-450.0 (BWD)",
+                "-402.0 (BWD)"
+            ],
+            "Total_Score": -2160.0,
+            "Avg_Score": -432.0,
+            "time_s": 111.62
+        }
+    ],
+    "45_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 761.39
+        }
+    ],
+    "71_2": [
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1ccn(C2CC(O)C(CO)O2)c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1cc[nH]c(=O)[nH]1.OCC1OC=CC1O",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O=c1cc[nH]c(=O)[nH]1.OCC1OC(O)CC1O"
+            ],
+            "Path": [
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-306.0 (FWD)",
+                "-504.0 (FWD)"
+            ],
+            "Total_Score": -810.0,
+            "Avg_Score": -405.0,
+            "time_s": 143.07
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1ccn(C2CC(O)C(CO)O2)c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1cc[nH]c(=O)[nH]1.OCC1OC=CC1O",
+                "CCC(=O)OC1CC(O)C(CO)O1.CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1cc[n-]c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O=c1cc[nH]c(=O)[nH]1.OCC1OC(O)CC1O"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-306.0 (FWD)",
+                "100.0 (FWD)",
+                "-704.0 (BWD)"
+            ],
+            "Total_Score": -910.0,
+            "Avg_Score": -303.33,
+            "time_s": 143.07
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1ccn(C2CC(O)C(CO)O2)c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1cc[nH]c(=O)[nH]1.OCC1OC=CC1O",
+                "CCC(=O)O.CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1cc[nH]c(=O)[nH]1.OCC1OC=CC1O",
+                "CCC(=O)O.CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O=c1cc[nH]c(=O)[nH]1.OCC1OC(O)CC1O",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O=c1cc[nH]c(=O)[nH]1.OCC1OC(O)CC1O"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-306.0 (FWD)",
+                "0.0 (FWD)",
+                "-504.0 (FWD)",
+                "-4.0 (BWD)"
+            ],
+            "Total_Score": -814.0,
+            "Avg_Score": -203.5,
+            "time_s": 143.07
+        },
+        {
+            "Mechanism": [
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1ccn(C2CC(O)C(CO)O2)c(=O)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1nccc(OC2CC(O)C(CO)O2)[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1[nH]c(OC2CC(O)C(CO)O2)cc[nH+]1",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1nc(OC2CC(O)C(CO)O2)cc[nH]1",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O.O=c1cc[nH]c(=O)n1C1CC(O)C(CO)O1",
+                "CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1ccccc1.O=c1cc[nH]c(=O)[nH]1.OCC1OC(O)CC1O"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "exo"
+            ],
+            "Scores": [
+                "94.0 (FWD)",
+                "-200.0 (FWD)",
+                "-806.0 (FWD)",
+                "-306.0 (BWD)",
+                "-306.0 (BWD)"
+            ],
+            "Total_Score": -1524.0,
+            "Avg_Score": -304.8,
+            "time_s": 143.07
+        }
+    ],
+    "972_1": [
+        {
+            "Mechanism": [
+                "*NC(COP(=O)([O-])OCC(C)(C)C(O)C(=O)NCCC(=O)NCCSC(=O)CC(*)O)C(*)=O.CCC(=O)O.CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1cnc[nH]1.CNC(C)C(N)=O.CNC(C)C(N)=O",
+                "*NC(COP(=O)([O-])OCC(C)(C)C(O)C(=O)NCCC(=O)NCCSC(=O)CC(*)O)C(*)=O.CCC(=O)[O-].CCc1c[nH+]c[nH]1.CCc1c[nH]cn1.CCc1ccc(O)cc1.CNC(C)C(N)=O.CNC(C)C(N)=O",
+                "*C=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OCC(N*)C(*)=O.CCC(=O)[O-].CCc1c[nH+]c[nH]1.CCc1c[nH]cn1.CCc1ccc(O)cc1.CNC(C)C(N)=O.CNC(C)C(N)=O.O"
+            ],
+            "Path": [
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (BWD)",
+                "-504.0 (BWD)"
+            ],
+            "Total_Score": -504.0,
+            "Avg_Score": -252.0,
+            "time_s": 257.34
+        },
+        {
+            "Mechanism": [
+                "*NC(COP(=O)([O-])OCC(C)(C)C(O)C(=O)NCCC(=O)NCCSC(=O)CC(*)O)C(*)=O.CCC(=O)O.CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1cnc[nH]1.CNC(C)C(N)=O.CNC(C)C(N)=O",
+                "*C=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OCC(N*)C(*)=O.CCC(=O)O.CCc1c[nH]cn1.CCc1ccc(O)cc1.CCc1cnc[nH]1.CNC(C)C(N)=O.CNC(C)C(N)=O.O",
+                "*C=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OCC(N*)C(*)=O.CCC(=O)[O-].CCc1c[nH]c[nH+]1.CCc1ccc(O)cc1.CCc1cnc[nH]1.CNC(C)C(N)=O.CNC(C)C(N)=O.O",
+                "*C=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OCC(N*)C(*)=O.CCC(=O)[O-].CCc1c[nH+]c[nH]1.CCc1c[nH]cn1.CCc1ccc(O)cc1.CNC(C)C(N)=O.CNC(C)C(N)=O.O"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "-504.0 (FWD)",
+                "0.0 (BWD)",
+                "0.0 (BWD)"
+            ],
+            "Total_Score": -504.0,
+            "Avg_Score": -168.0,
+            "time_s": 257.34
+        }
+    ],
+    "196_1": [
+        {
+            "Mechanism": [
+                "CC(C)O.CCCCC[NH3+].CCc1ccc(O)cc1.O.O.O=C(C=Cc1ccccc1)c1ccccc1[O-]",
+                "CC(C)O.CCCCC[NH2+]C(C=C(O)c1ccccc1[O-])c1ccccc1.CCc1ccc(O)cc1.O.O",
+                "CC(C)O.CCCCCN.CCc1ccc(O)cc1.O.O.O=C(C=Cc1ccccc1)c1ccccc1O",
+                "CC(C)O.CCCCCN.CCc1ccc(O)cc1.O.O.O=C1CC(c2ccccc2)Oc2ccccc21",
+                "CC(C)O.CCCCC[NH3+].CCc1ccc(O)cc1.O.O=C1CC(c2ccccc2)Oc2ccccc21.[OH-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-454.0 (FWD)",
+                "-1254.0 (FWD)",
+                "-504.0 (FWD)",
+                "-200.0 (BWD)"
+            ],
+            "Total_Score": -2412.0,
+            "Avg_Score": -603.0,
+            "time_s": 109.74
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCCCC[NH3+].CCc1ccc(O)cc1.O.O.O=C(C=Cc1ccccc1)c1ccccc1[O-]",
+                "CC(C)O.CCCCC[NH2+]C(C=C(O)c1ccccc1[O-])c1ccccc1.CCc1ccc(O)cc1.O.O",
+                "CC(C)O.CCCCCN.CCc1ccc(O)cc1.O.Oc1ccccc1C(O)(O)C=Cc1ccccc1",
+                "CC(C)O.CCCCCN.CCc1ccc(O)cc1.O.OC1(O)CC(c2ccccc2)Oc2ccccc21",
+                "CC(C)O.CCCCCN.CCc1ccc(O)cc1.O.O.O=C1CC(c2ccccc2)Oc2ccccc21",
+                "CC(C)O.CCCCC[NH3+].CCc1ccc(O)cc1.O.O=C1CC(c2ccccc2)Oc2ccccc21.[OH-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-454.0 (FWD)",
+                "-500.0 (FWD)",
+                "-504.0 (BWD)",
+                "548.0 (BWD)",
+                "-200.0 (BWD)"
+            ],
+            "Total_Score": -1110.0,
+            "Avg_Score": -222.0,
+            "time_s": 109.74
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCCCC[NH3+].CCc1ccc(O)cc1.O.O.O=C(C=Cc1ccccc1)c1ccccc1[O-]",
+                "CC(C)O.CCCCC[NH2+]C(C=C(O)c1ccccc1[O-])c1ccccc1.CCc1ccc(O)cc1.O.O",
+                "CC(C)OC(O)(C=Cc1ccccc1)c1ccccc1O.CCCCCN.CCc1ccc(O)cc1.O.O",
+                "CC(C)OC1=CC(c2ccccc2)Oc2ccccc21.CCCCCN.CCc1ccc(O)cc1.O.O.O",
+                "CC(C)OC1=CC(c2ccccc2)Oc2ccccc21.CCCCC[NH3+].CCc1ccc(O)cc1.O.O.[OH-]",
+                "CC(C)OC1(O)CC(c2ccccc2)Oc2ccccc21.CCCCC[NH3+].CCc1ccc(O)cc1.O.[OH-]",
+                "CC(C)O.CCCCC[NH3+].CCc1ccc(O)cc1.O.O=C1CC(c2ccccc2)Oc2ccccc21.[OH-]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "exo"
+            ],
+            "Scores": [
+                "-454.0 (FWD)",
+                "-500.0 (FWD)",
+                "-904.0 (BWD)",
+                "-200.0 (BWD)",
+                "-504.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": -2014.0,
+            "Avg_Score": -335.67,
+            "time_s": 109.74
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CCCCC[NH3+].CCc1ccc(O)cc1.O.O.O=C(C=Cc1ccccc1)c1ccccc1[O-]",
+                "CC(C)OC(O)(C=Cc1ccccc1)c1ccccc1[O-].CCCCC[NH3+].CCc1ccc(O)cc1.O.O",
+                "C=Cc1ccccc1.CC(C)OC(O)(O)c1ccccc1[O-].CCCCC[NH3+].CCc1ccc(O)cc1.O",
+                "C=Cc1ccccc1.CC(C)O.CCCCCN.CCc1ccc(O)cc1.O.O=C(O)c1ccccc1O",
+                "CC(C)O.CC(O)c1ccccc1.CCCCCN.CCc1ccc(O)cc1.O=C(O)c1ccccc1O",
+                "CC(C)O.CC(Oc1ccccc1C(=O)O)c1ccccc1.CCCCCN.CCc1ccc(O)cc1.O",
+                "CC(C)OC(O)(O)c1ccccc1OC(C)c1ccccc1.CCCCC[NH3+].CCc1ccc(O)cc1.[OH-]",
+                "CC(C)OC1(O)CC(c2ccccc2)Oc2ccccc21.CCCCC[NH3+].CCc1ccc(O)cc1.O.[OH-]",
+                "CC(C)O.CCCCC[NH3+].CCc1ccc(O)cc1.O.O=C1CC(c2ccccc2)Oc2ccccc21.[OH-]"
+            ],
+            "Path": [
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-504.0 (FWD)",
+                "-654.0 (FWD)",
+                "300.0 (FWD)",
+                "500.0 (BWD)",
+                "-654.0 (BWD)",
+                "300.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": 384.0,
+            "Avg_Score": 48.0,
+            "time_s": 109.74
+        }
+    ],
+    "593_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 128.04
+        }
+    ],
+    "971_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 130.52
+        }
+    ],
+    "315_1": [
+        {
+            "Mechanism": [
+                "*C=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C(O)CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo"
+            ],
+            "Scores": [
+                "-504.0 (BWD)"
+            ],
+            "Total_Score": -504.0,
+            "Avg_Score": -504.0,
+            "time_s": 182.44
+        },
+        {
+            "Mechanism": [
+                "*C=CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C=CC(O)(O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*C1CC(O)(SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC2OC(n3cnc4c(N)ncnc43)C(O)C2OP(=O)([O-])[O-])O1.CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*C(O)CC(=O)SCCNC(=O)CCNC(=O)C(O)C(C)(C)COP(=O)([O-])OP(=O)([O-])OCC1OC(n2cnc3c(N)ncnc32)C(O)C1OP(=O)([O-])[O-].CCCC(=O)[O-].CCCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-58.0 (FWD)",
+                "496.0 (FWD)",
+                "942.0 (BWD)"
+            ],
+            "Total_Score": 1380.0,
+            "Avg_Score": 460.0,
+            "time_s": 182.44
+        }
+    ],
+    "752_1": [
+        {
+            "Mechanism": [
+                "CCC(C)C.CCCC(N)=O.CCCCC[NH3+].CCc1ccc(O)cc1.NC(=O)C1=CN(C2OC(COP(=O)([O-])OP(=O)([O-])OCC3OC(n4cnc5c(N)ncnc54)C(OP(=O)([O-])[O-])C3O)C(O)C2O)C=CC1.Nc1nc2c(c(=O)[nH]1)[NH+]=C(CNc1ccc(C(=O)NC(CCC(=O)[O-])C(=O)[O-])cc1)CN2",
+                "CCC(C)C.CCCC(N)=O.CCCCC[NH2+]C1(CNc2ccc(C(=O)NC(CCC(=O)[O-])C(=O)[O-])cc2)CNc2nc(N)[nH]c(=O)c2[NH2+]1.CCc1ccc(O)cc1.NC(=O)C1=CN(C2OC(COP(=O)([O-])OP(=O)([O-])OCC3OC(n4cnc5c(N)ncnc54)C(OP(=O)([O-])[O-])C3O)C(O)C2O)C=CC1",
+                "CCC(C)C.CCCC(N)=O.CCCCCN.CCc1ccc(O)cc1.NC(=O)c1ccc[n+](C2OC(COP(=O)([O-])OP(=O)([O-])OCC3OC(n4cnc5c(N)ncnc54)C(OP(=O)([O-])[O-])C3O)C(O)C2O)c1.Nc1nc2c(c(=O)[nH]1)[NH2+]C(CNc1ccc(C(=O)NC(CCC(=O)[O-])C(=O)[O-])cc1)CN2",
+                "CCC(C)C.CCCC(N)=O.CCCCC[NH3+].CCc1ccc(O)cc1.NC(=O)c1ccc[n+](C2OC(COP(=O)([O-])OP(=O)([O-])OCC3OC(n4cnc5c(N)ncnc54)C(OP(=O)([O-])[O-])C3O)C(O)C2O)c1.Nc1nc2c(c(=O)[nH]1)NC(CNc1ccc(C(=O)NC(CCC(=O)[O-])C(=O)[O-])cc1)CN2"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-450.0 (FWD)",
+                "-1354.0 (FWD)",
+                "-200.0 (BWD)"
+            ],
+            "Total_Score": -2004.0,
+            "Avg_Score": -668.0,
+            "time_s": 417.09
+        }
+    ],
+    "1003_1": [
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CC[O-].CCc1c[nH+]c[nH]1.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.O=C([O-])C=CC(=O)[O-].[NH4+]"
+            ],
+            "Path": [
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "-504.0 (FWD)"
+            ],
+            "Total_Score": -504.0,
+            "Avg_Score": -252.0,
+            "time_s": 172.29
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CC[O-].CCc1c[nH+]c[nH]1.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1c[nH+]c[nH]1.[NH3+]C([CH-]C(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1c[nH+]c[nH]1.NC(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCOC(CC(=O)[O-])C(=O)[O-].CCc1c[nH+]c[nH]1.N",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCOC(CC(=O)[O-])C(=O)[O-].CCc1cnc[nH]1.[NH4+]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.O=C([O-])C=CC(=O)[O-].[NH4+]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo",
+                "exo",
+                "exo"
+            ],
+            "Scores": [
+                "-452.0 (FWD)",
+                "-454.0 (FWD)",
+                "-300.0 (FWD)",
+                "-402.0 (BWD)",
+                "-500.0 (BWD)"
+            ],
+            "Total_Score": -2108.0,
+            "Avg_Score": -421.6,
+            "time_s": 172.29
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CC[O-].CCc1c[nH+]c[nH]1.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CC[O-].CCc1cnc[nH]1.[NH3+]C(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.[NH3+]C([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.N.O=C([O-])C=CC(=O)O",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCCN.CCO.CCO.CCO.CCc1cnc[nH]1.O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.O=C([O-])C=CC(=O)[O-].[NH4+]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "-2.0 (FWD)",
+                "-452.0 (FWD)",
+                "-850.0 (FWD)",
+                "198.0 (BWD)",
+                "-2.0 (BWD)"
+            ],
+            "Total_Score": -1108.0,
+            "Avg_Score": -221.6,
+            "time_s": 172.29
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CC[O-].CCc1c[nH+]c[nH]1.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[n-]1.[NH3+]C(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1c[n-]cn1.[NH3+]C(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1c[n-]c[nH+]1.[NH3+]C([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1c[n-]cn1.O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.O=C([O-])C=CC(=O)[O-].[NH4+]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "0.0 (FWD)",
+                "-2.0 (FWD)",
+                "0.0 (BWD)",
+                "-250.0 (BWD)",
+                "-852.0 (BWD)",
+                "-2.0 (BWD)"
+            ],
+            "Total_Score": -1106.0,
+            "Avg_Score": -184.33,
+            "time_s": 172.29
+        },
+        {
+            "Mechanism": [
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CC[O-].CCc1c[nH+]c[nH]1.[NH3+]C(CC(=O)[O-])C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CC[O-].CCc1cnc[nH]1.[NH3+]C(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.[NH3+]C([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.NC(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1c[n-]c[nH+]1.NC(CC(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1c[n-]c[nH+]1.[NH3+]C([CH-]C(=O)O)C(=O)[O-]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1c[n-]cn1.O=C([O-])C=CC(=O)O.[NH4+]",
+                "CC(C)O.CC(C)O.CC(C)O.CCC(N)=O.CCCCC[NH3+].CCO.CCO.CCO.CCc1cnc[nH]1.O=C([O-])C=CC(=O)[O-].[NH4+]"
+            ],
+            "Path": [
+                "exo",
+                "exo",
+                "endo",
+                "exo",
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "-2.0 (FWD)",
+                "-452.0 (FWD)",
+                "-652.0 (FWD)",
+                "0.0 (BWD)",
+                "-256.0 (BWD)",
+                "-852.0 (BWD)",
+                "-2.0 (BWD)"
+            ],
+            "Total_Score": -2216.0,
+            "Avg_Score": -316.57,
+            "time_s": 172.29
+        }
+    ],
+    "79_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 79.15
+        }
+    ],
+    "175_1": [
+        {
+            "Mechanism": [
+                "*C([NH3+])C(=O)NC(*)C(=O)[O-].CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C(NC(O)(OC(C)C)C(*)[NH3+])C(=O)[O-].CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C(N)C(=O)[O-].*C([NH3+])C(=O)OC(C)C.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C(N)C(=O)[O-].*C([NH3+])C(O)(O)OC(C)C.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*C(N)C(=O)[O-].*C([NH3+])C(=O)O.CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-454.0 (FWD)",
+                "-256.0 (FWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": 386.0,
+            "Avg_Score": 96.5,
+            "time_s": 136.24
+        },
+        {
+            "Mechanism": [
+                "*C([NH3+])C(=O)NC(*)C(=O)[O-].CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C(NC(O)(OC(C)C)C(*)[NH3+])C(=O)[O-].CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C([NH2+]C(O)(OC(C)C)C(*)N)C(=O)[O-].CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C(N)C(=O)[O-].*C(N)C(O)(O)OC(C)C.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.C[NH2+]C(C)C",
+                "*C(N)C(=O)[O-].*C([NH3+])C(O)(O)OC(C)C.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C",
+                "*C(N)C(=O)[O-].*C([NH3+])C(=O)O.CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "endo",
+                "exo",
+                "endo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "-206.0 (FWD)",
+                "-904.0 (BWD)",
+                "392.0 (BWD)",
+                "548.0 (BWD)"
+            ],
+            "Total_Score": 378.0,
+            "Avg_Score": 75.6,
+            "time_s": 136.24
+        },
+        {
+            "Mechanism": [
+                "*C([NH3+])C(=O)NC(*)C(=O)[O-].CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C(NC(O)(OC(C)C)C(*)[NH3+])C(=O)[O-].CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C.O",
+                "*C(NC(O)(OC(C)C)C(*)N)C(=O)[O-].CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.C[NH2+]C(C)C.O",
+                "*C(NC(O)(OC(C)C)C(*)N)C(=O)[O-].CC(C)O.CCC(=O)O.CCC(=O)O.CNC(C)C.CNC(C)C.O",
+                "*C(N)C(=O)[O-].*C(N)C(O)(O)OC(C)C.CC(C)O.CCC(=O)O.CCC(=O)O.CNC(C)C.CNC(C)C",
+                "*C(N)C(=O)O.*C(N)C(=O)[O-].CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)O.CNC(C)C.CNC(C)C",
+                "*C(N)C(=O)[O-].*C([NH3+])C(=O)O.CC(C)O.CC(C)O.CCC(=O)O.CCC(=O)[O-].CNC(C)C.CNC(C)C"
+            ],
+            "Path": [
+                "endo",
+                "endo",
+                "exo",
+                "endo",
+                "endo",
+                "exo"
+            ],
+            "Scores": [
+                "548.0 (FWD)",
+                "396.0 (FWD)",
+                "-402.0 (FWD)",
+                "-504.0 (BWD)",
+                "548.0 (BWD)",
+                "-6.0 (BWD)"
+            ],
+            "Total_Score": 580.0,
+            "Avg_Score": 96.67,
+            "time_s": 136.24
+        }
+    ],
+    "22_1": [
+        {
+            "Mechanism": null,
+            "Path": null,
+            "Scores": null,
+            "Total_Score": null,
+            "Avg_Score": null,
+            "time_s": 258.88
+        }
+    ],
+    "867_2": [
+        {
+            "Mechanism": [
+                "CBr.CCc1ccc(O)cc1.O.[NH3+]C(CCC(=O)NC(CS)C(=O)NCC(=O)[O-])C(=O)[O-]",
+                "CBr.CCc1ccc(O)cc1.NC(CCC(=O)NC(CS)C(=O)NCC(=O)[O-])C(=O)O.O",
+                "CCc1ccc(O)cc1.CSCC(NC(=O)CCC([NH3+])C(=O)O)C(=O)NCC(=O)[O-].O.[Br-]",
+                "CCc1ccc(O)cc1.CSCC(NC(=O)CCC([NH3+])C(=O)[O-])C(=O)NCC(=O)[O-].[Br-].[OH3+]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "800.0 (FWD)",
+                "-704.0 (FWD)",
+                "198.0 (BWD)"
+            ],
+            "Total_Score": 294.0,
+            "Avg_Score": 98.0,
+            "time_s": 80.4
+        },
+        {
+            "Mechanism": [
+                "CBr.CCc1ccc(O)cc1.O.[NH3+]C(CCC(=O)NC(CS)C(=O)NCC(=O)[O-])C(=O)[O-]",
+                "CBr.CCc1ccc(O)cc1.NC(CCC(=O)NC(CS)C(=O)NCC(=O)O)C(=O)[O-].O",
+                "CCc1ccc(O)cc1.CSCC(NC(=O)CCC([NH3+])C(=O)[O-])C(=O)NCC(=O)O.O.[Br-]",
+                "CCc1ccc(O)cc1.CSCC(NC(=O)CCC([NH3+])C(=O)[O-])C(=O)NCC(=O)[O-].[Br-].[OH3+]"
+            ],
+            "Path": [
+                "exo",
+                "endo",
+                "endo"
+            ],
+            "Scores": [
+                "800.0 (FWD)",
+                "-704.0 (FWD)",
+                "198.0 (BWD)"
+            ],
+            "Total_Score": 294.0,
+            "Avg_Score": 98.0,
+            "time_s": 80.4
+        }
+    ]
+}

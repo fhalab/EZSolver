@@ -46,6 +46,4 @@ env/
 Thumbs.db
 
 # Project-specific outputs
-EZFlow_results/
-EZSolver_results/
 logs/
