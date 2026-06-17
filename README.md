@@ -141,11 +141,11 @@ sh run_EZSolver.sh
 
 ## 📊 Mechanism Review UI & Operation Guidelines
 
-The repository includes [review_mechanisms.ipynb](located in `EZSolver_results/`) to visually inspect and annotate search results using an interactive browser-based UI (`ipywidgets` + `rdkit`).
+The repository includes [review_mechanisms.ipynb](review_mechanisms.ipynb) to visually inspect and annotate search results using an interactive browser-based UI (`ipywidgets` + `rdkit`).
 
 ### ⚙️ How to Start
 1. **Configure File Path (Cell 2)**:
-   - Modify the `JSON_FILE = Path("your_result.json")` line to target your solved json file (e.g., `EZSolver_20.json`).
+   - Modify the `JSON_FILE = Path("EZSolver_results/your_result.json")` line to target your solved JSON file (e.g., `EZSolver_results/EZSolver_20.json`).
    - The notebook automatically determines the sample name, sets up column mappings (`top1` and `top5`), and designates the output to `your_result_results.csv`.
 2. **Initialize / Load CSV (Cell 3)**:
    - Run the cell to load any existing annotations. It imports previous labels (fully compatible with legacy column names), pre-fills `none` for invalid reactions, and populates the `time` column with the execution times in seconds.
