@@ -1,0 +1,59 @@
+# --- 核心深度學習框架 (使用 CUDA 11.8 版本的 PyTorch) ---
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.1.2
+torchdiffeq==0.2.4
+
+# --- 數值計算 ---
+numpy==1.26.4
+
+# --- 化學信息學 ---
+rdkit==2024.3.3
+rxn-chem-utils==1.6.0
+rxn-utils==2.0.0
+rxnmapper==0.4.2
+
+# 图网络和数据结构
+networkx==3.3
+
+# 数学和科学计算
+scipy==1.15.3
+pandas==2.3.3
+sympy==1.14.0
+
+# 工具库
+iteround==1.0.4
+
+# 可视化
+matplotlib==3.9.1
+pillow==12.0.0
+
+# 网络请求
+requests==2.32.5
+
+# 机器学习和NLP
+transformers==4.36.2
+tokenizers>=0.14,<0.19
+huggingface-hub
+safetensors
+
+# 数据库
+pymongo==4.15.5
+
+# 配置管理
+pydantic==2.12.5
+pydantic-core==2.41.5
+pydantic-settings==2.12.0
+python-dotenv==1.2.1
+
+# 工具
+tqdm==4.67.1
+click==8.3.1
+pyyaml==6.0.3
+beautifulsoup4==4.14.3
+diskcache==5.6.3
+filelock==3.20.0
+fsspec==2025.10.0
+regex==2025.11.3
+markdown>=3.3.6
+setuptools<82
+ipywidgets>=8.1.0
