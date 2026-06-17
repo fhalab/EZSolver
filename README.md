@@ -31,6 +31,26 @@ All dependencies, including PyTorch configured for CUDA 11.8 and chemistry libra
 pip install -r requirements.txt
 ```
 
+---
+
+## 📁 Dataset Descriptions
+
+The repository contains several datasets under [data/](data/) configured for different training and evaluation purposes:
+
+### 1. Training & Evaluation Datasets ([data/EZFlow/](data/EZFlow/))
+* **`EZFlow/`**:
+  - `train.txt` / `val.txt`: Raw reaction mechanism datasets **without** MMFF energy classification.
+  - `train_exo.txt` / `val_exo.txt`: Preprocessed and thermodynamically classified datasets **processed by MMFF94** force field calculations (ensuring exothermic directionality).
+* **`OOD_Benchmark/`**:
+  - Datasets specifically curated for training comparison against baseline models **EZMechanism** and **Mechfind**.
+
+### 2. Mechanism Search Evaluation Datasets ([data/EZSolver/](data/EZSolver/))
+The JSON files in this directory are target reactions used to evaluate EZSolver's multi-step mechanism pathfinding:
+* `EZSolver_test.json`: The Out-of-Distribution (OOD) task dataset established in this work to evaluate mechanism prediction.
+* `OOD_Benchmark.json`: The benchmark dataset used to compare EZSolver's mechanism pathfinding performance against **EZMechanism** and **Mechfind**.
+
+---
+
 ## 🚀 Execution & Usage
 
 ### 1. Training the Model
@@ -126,26 +146,6 @@ python mmff.py
   * `*_fwd.txt`: Reactions that are exothermic ($\Delta E < 0$).
   * `*_bwd.txt`: Reactions that are endothermic ($\Delta E > 0$).
   * `*_combined.txt`: Flipped backward reactions combined with forward reactions to keep all pathways exothermic.
-
----
-
-## 📁 Dataset Descriptions
-
-The repository contains several datasets under [data/](data/) configured for different training and evaluation purposes:
-
-### 1. Training & Evaluation Datasets ([data/EZFlow/](data/EZFlow/))
-* **`EZFlow/`**:
-  - `train.txt` / `val.txt`: Raw reaction mechanism datasets **without** MMFF energy classification.
-  - `train_exo.txt` / `val_exo.txt`: Preprocessed and thermodynamically classified datasets **processed by MMFF94** force field calculations (ensuring exothermic directionality).
-* **`OOD_Benchmark/`**:
-  - Datasets specifically curated for training comparison against baseline models **EZMechanism** and **Mechfind**.
-
-### 2. Mechanism Search Evaluation Datasets ([data/EZSolver/](data/EZSolver/))
-The JSON files in this directory are target reactions used to evaluate EZSolver's multi-step mechanism pathfinding:
-* `EZSolver_test.json`: The Out-of-Distribution (OOD) task dataset established in this work to evaluate mechanism prediction.
-* `OOD_Benchmark.json`: The benchmark dataset used to compare EZSolver's mechanism pathfinding performance against **EZMechanism** and **Mechfind**.
-
----
 
 ## 📂 Project Structure
 
