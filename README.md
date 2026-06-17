@@ -68,8 +68,8 @@ sh run_EZFlow.sh
 
 **Details & Parameters:**
 
-* **Input test file**: Configured via `TEST_FILE` (default: `../EZSolver_assets/data/EZFlow/EZFlow/test.txt` - a text file containing reaction SMILES).
-* **Model checkpoint**: Loaded via `LOAD_FROM` (default: `../EZSolver_assets/checkpoints/EZFlow.pt`).
+* **Input test file**: Configured via `TEST_FILE` (default: `data/EZFlow/EZFlow/test.txt` - a text file containing reaction SMILES).
+* **Model checkpoint**: Loaded via `LOAD_FROM` (default: `checkpoints/EZFlow.pt`).
 * **Key parameters**:
   * `SAMPLE_SIZE` (default `200`): Number of ODE integration steps / trajectory samples generated per reaction.
   * `SIGMA` (default `0.08`): Standard deviation for flow matching training/inference.
@@ -86,12 +86,12 @@ sh run_EZSolver.sh
 **Details & Workflow:**
 * **Script executed**: `EZSolver.py` (which runs local evaluation and search algorithm).
 * **Workflow**:
-  1. **Load Inputs**: Reads a JSON database of target chemical reactions from the path in `REACTIONS` (default: `../EZSolver_assets/data/EZSolver/EZSolver_test.json`).
+  1. **Load Inputs**: Reads a JSON database of target chemical reactions from the path in `REACTIONS` (default: `data/EZSolver/EZSolver_test.json`).
   2. **Bidirectional Search**: Simulates reaction pathways from both ends simultaneously. For both the reactant front (forward search) and the product front (backward search), the solver runs **both `exo` (standard flow) and `endo` (inverse flow)** at each step to find intersecting intermediate states.
   3. **Pruning & Filtering**: Evaluates intermediates and penalizes paths violating chemical constraints (like octet rules, invalid radical formations, strained ring formation) and 2D masks.
   4. **Output Results**: Reconstructs and sorts the matched paths by length and score, and exports them to a JSON file at `MECHANISM_RESULTS` (default: `EZSolver_results/20.json`).
 * **Configurable variables in `run_EZSolver.sh`**:
-  * `LOAD_FROM`: Path to the model checkpoint `.pt` file (e.g. `../EZSolver_assets/checkpoints/EZFlow.pt`).
+  * `LOAD_FROM`: Path to the model checkpoint `.pt` file (e.g. `checkpoints/EZFlow.pt`).
   * `BEAM_SIZE` (default `10`): Beam search width for pathway tracking.
   * `MAX_DEPTH` (default `4`): Maximum search depth (maximum number of steps).
   * `SAMPLE_SIZE` (default `160`): Candidate sample size generated for each intermediate step.
