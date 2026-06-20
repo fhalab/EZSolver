@@ -80,8 +80,9 @@ The repository contains several datasets under [data/](data/) configured for dif
 
 ### 1. Training & Evaluation Datasets ([data/EZFlow/](data/EZFlow/))
 * **`EZFlow/`**:
-  - `train.txt` / `val.txt`: Raw reaction mechanism datasets **without** MMFF energy classification.
-  - `train_exo.txt` / `val_exo.txt`: Preprocessed and thermodynamically classified datasets **processed by MMFF94** force field calculations (ensuring exothermic directionality).
+  - `train.txt` / `val.txt`: Mapped reaction elementary steps datasets **without** MMFF energy classification.
+  - `train_exo.txt` / `val_exo.txt`: Mapped reaction elementary steps datasets **with** MMFF energy classification (ensuring exothermic directionality).
+  - `test.txt`: The test split consisting of 186 elementary steps, which serves as the test file for evaluating single-step prediction accuracy (e.g. via `run_EZFlow.sh`).
 * **`OOD_Benchmark/`**:
   - Datasets specifically curated for training comparison against baseline models **EZMechanism** and **Mechfind**.
 
