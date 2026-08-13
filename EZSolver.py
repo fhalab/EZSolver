@@ -12,7 +12,7 @@ from collections import defaultdict
 import copy
 import json
 from utils.data_utils import ReactionDataset, BEmatrix_to_mol, get_BE_matrix, get_aa_list, get_chiral_changed_atoms, get_atom_type, preprocess
-from utils.train_utils import log_rank_0, setup_logger, log_args
+from utils.train_utils import log_rank_0, setup_logger, log_args, set_seed
 from utils.predict_utils import predict_pathway, custom_round
 from utils.physical_filters import evaluate_chemistry,find_radical, octet, check_biochemical_charge_sanity
 
@@ -405,7 +405,8 @@ def build_full_path(overlap_smi, r_std, p_std, fwd_label, bwd_label):
     return mechanism, energy_path, score_path
 
 def main(args, top_k, num_rounds):
-    result_dir = os.path.abspath(args.result_path or "test_leo")
+    set_seed(args.seed)
+    result_dir = os.path.abspath(args.result_path)
     os.makedirs(result_dir, exist_ok=True)
     old_mechsolve_path = os.path.join(result_dir, "mechsolve_path.txt")
     old_state_smi = os.path.join(result_dir, "state_smi.txt")

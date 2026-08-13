@@ -84,3 +84,5 @@ class Args:
     filter_chem = os.environ.get("FILTER_CHEM", "True").lower() == "true"
 
     use_wandb = os.environ.get("USE_WANDB", "False").lower() == "true"
+
+    seed = int(os.environ.get("SEED", 42))

@@ -11,7 +11,7 @@ from settings import Args
 from model.attn_encoder import AttnEncoderXL
 from model.flow_matching import ConditionalFlowMatcher
 from utils.data_utils import ReactionDataset
-from utils.train_utils import log_rank_0, setup_logger, log_args
+from utils.train_utils import log_rank_0, setup_logger, log_args, set_seed
 from torch.utils.data import DataLoader, RandomSampler, SequentialSampler
 
 #torch.serialization.add_safe_globals([Args])
@@ -110,6 +110,7 @@ def compute_topk_accuracy(metrics, sample_size: int):
 
 def main(args):
     """Main evaluation loop matching train.py structure."""
+    set_seed(args.seed)
     # Force GPU usage for distributed training; fall back to CPU if unavailable
     if torch.cuda.is_available():
         args.device = torch.device("cuda")
